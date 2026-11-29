@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-11-28",
+  "conferidoEm": "2026-11-29",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -938,6 +938,51 @@
       "inscricoesAte": "2026-11-13",
       "link": "https://portalpadrao.ufma.br/ageufma/noticias/noticias-gerais/ufma-abre-inscricoes-para-mestrado-e-doutorado-em-direito-com-oferta-de-33-vagas-no-total",
       "fonte": "Portal oficial da AGEUFMA/UFMA (portalpadrao.ufma.br); inscrições encerradas recentemente em 13/11/2026. Achado com Gemini em 28/11/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "instituto-federal-do-amazonas-ifam-mestrado-profissional-em-antropologia-rural-e-tecnologias-sociais-ppgp-arts-edital-n-",
+      "programa": "Mestrado Profissional em Antropologia Rural e Tecnologias Sociais (PPGP-ARTS) - Edital nº 004/2026",
+      "area": "ciencias-sociais",
+      "instituicao": "Instituto Federal do Amazonas (IFAM)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "1º semestre de 2027",
+      "inscricoesDe": "2026-11-16",
+      "inscricoesAte": "2026-12-04",
+      "link": "https://portal.ifam.edu.br/pro-reitorias/pesquisa-e-inovacao/dgp/editaisdadiretoriadeposgraduacao/ppgarts-2027_1/",
+      "fonte": "Portal oficial do Instituto Federal do Amazonas (portal.ifam.edu.br). Achado com Gemini em 29/11/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-de-vicosa-ufv-instituto-federal-de-minas-gerais-ifmg-programa-de-pos-graduacao-em-politica-social-p",
+      "programa": "Programa de Pós-Graduação em Política Social (PPGPS) - Doutorado Interinstitucional (DINTER) UFV/IFMG",
+      "area": "politicas-publicas",
+      "instituicao": "Universidade Federal de Viçosa (UFV) / Instituto Federal de Minas Gerais (IFMG)",
+      "esfera": "federal",
+      "niveis": [
+        "doutorado"
+      ],
+      "ingresso": "1º semestre de 2027",
+      "inscricoesDe": "2026-10-20",
+      "inscricoesAte": "2026-12-03",
+      "link": "https://gps.ufv.br/gps-web/editais/1679/",
+      "fonte": "Sistema de Gestão de Processos e Serviços da Universidade Federal de Viçosa (gps.ufv.br); exclusivo para servidores ativos do IFMG. Achado com Gemini em 29/11/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "instituto-federal-do-rio-grande-do-norte-ifrn-especializacao-em-literatura-e-ensino-ead-campus-natal-zona-leste-1-semest",
+      "programa": "Especialização em Literatura e Ensino (EaD - Campus Natal-Zona Leste)",
+      "area": "comunicacao-letras",
+      "instituicao": "Instituto Federal do Rio Grande do Norte (IFRN)",
+      "esfera": "federal",
+      "niveis": [
+        "especializacao"
+      ],
+      "ingresso": "1º semestre de 2027",
+      "inscricoesDe": "2026-11-10",
+      "inscricoesAte": "2026-11-30",
+      "link": "https://portal.ifrn.edu.br/campus/reitoria/noticias/curso-de-especializacao-a-distancia-abrem-80-vagas-para-ingresso-em-2027/",
+      "fonte": "Portal oficial do Instituto Federal do Rio Grande do Norte (portal.ifrn.edu.br). Achado com Gemini em 29/11/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
