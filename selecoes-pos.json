@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-11-29",
+  "conferidoEm": "2026-12-02",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -983,6 +983,21 @@
       "inscricoesAte": "2026-11-30",
       "link": "https://portal.ifrn.edu.br/campus/reitoria/noticias/curso-de-especializacao-a-distancia-abrem-80-vagas-para-ingresso-em-2027/",
       "fonte": "Portal oficial do Instituto Federal do Rio Grande do Norte (portal.ifrn.edu.br). Achado com Gemini em 29/11/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "tribunal-de-contas-do-estado-de-minas-gerais-tce-mg-escola-de-contas-especializacao-em-financas-publicas-ead-2027",
+      "programa": "Especialização em Finanças Públicas (EaD)",
+      "area": "politicas-publicas",
+      "instituicao": "Tribunal de Contas do Estado de Minas Gerais (TCE-MG / Escola de Contas)",
+      "esfera": "estadual",
+      "niveis": [
+        "especializacao"
+      ],
+      "ingresso": "2027",
+      "inscricoesDe": "2026-11-16",
+      "inscricoesAte": "2026-11-30",
+      "link": "https://www.tce.mg.gov.br/Inscricoes-abertas-para-especializacao-em-Financas-Publicas-a-distancia-.html/Noticia/1111629333",
+      "fonte": "Portal oficial do TCE-MG (tce.mg.gov.br); 120 vagas gratuitas para servidores municipais de MG (encerrada nos últimos 15 dias). Achado com Gemini em 02/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
