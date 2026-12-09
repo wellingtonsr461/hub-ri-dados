@@ -847,6 +847,78 @@
       "lidoEm": "2026-12-06",
       "adicionadas": 1,
       "recusadas": 0
+    },
+    {
+      "id": "1L6w-v69xpbyrMkyaBXvmRr5wyBWAAoqaBEe5P7mNUaM",
+      "titulo": "HUBRI vagas-todas 2026-12-07",
+      "modificadoEm": "2026-12-07T08:45:41.457Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 22,
+      "recusadas": 74
+    },
+    {
+      "id": "1CAy0ySLN8OKF4evrTg73Hbls-tB7440hoVc34zWTwao",
+      "titulo": "HUBRI vagas-consultorias 2026-12-07",
+      "modificadoEm": "2026-12-07T08:47:46.349Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 0,
+      "recusadas": 23
+    },
+    {
+      "id": "1qzWcrE63MXt5UBoW1D6YIeAdCSiQwL7o3BaXiDstq0U",
+      "titulo": "HUBRI selecoes-pos 2026-12-07",
+      "modificadoEm": "2026-12-07T08:48:51.465Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 0,
+      "recusadas": 2
+    },
+    {
+      "id": "1_mpLZY0-xVGmyR6t8eazZniAOxvY3f8nS8AGgnanLrI",
+      "titulo": "HUBRI vagas-todas 2026-12-08",
+      "modificadoEm": "2026-12-08T09:01:59.330Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 28,
+      "recusadas": 62
+    },
+    {
+      "id": "14O3ExAzu7OKymWql24Iz08QFj2TV6-NyNTc6Camk5_4",
+      "titulo": "HUBRI vagas-consultorias 2026-12-08",
+      "modificadoEm": "2026-12-08T09:03:05.057Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 0,
+      "recusadas": 24
+    },
+    {
+      "id": "1ojrcgNvN-vl9BOEqvQ0wsxULsAQJnEccTYquqglUmxg",
+      "titulo": "HUBRI selecoes-pos 2026-12-08",
+      "modificadoEm": "2026-12-08T09:03:31.336Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 1,
+      "recusadas": 0
+    },
+    {
+      "id": "1RopIh0PO5LgRM7yr9W0QKHrpRJTQ1BplBfdR04FezhI",
+      "titulo": "HUBRI vagas-todas 2026-12-09",
+      "modificadoEm": "2026-12-09T09:07:40.491Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 34,
+      "recusadas": 80
+    },
+    {
+      "id": "1JDry65GrELAzLlHQJrvCAzxTG4Eeqyr5sawWJHF19lw",
+      "titulo": "HUBRI vagas-consultorias 2026-12-09",
+      "modificadoEm": "2026-12-09T09:08:25.116Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 2,
+      "recusadas": 32
+    },
+    {
+      "id": "1NpnttMeqeyqCHoju643SahCVIG39T7U4VcbxuDEqTJw",
+      "titulo": "HUBRI selecoes-pos 2026-12-09",
+      "modificadoEm": "2026-12-09T09:09:36.518Z",
+      "lidoEm": "2026-12-09",
+      "adicionadas": 1,
+      "recusadas": 0
     }
   ]
 }

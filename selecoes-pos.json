@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-06",
+  "conferidoEm": "2026-12-09",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -997,6 +997,36 @@
       "inscricoesAte": "2026-12-16",
       "link": "https://www.ufsj.edu.br/pgdplat/processos_seletivos.php",
       "fonte": "Página oficial de Processos Seletivos do PPGDPLAT/UFSJ (homologação das inscrições a partir de 16/12/2026). Achado com Gemini em 06/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-do-amazonas-ufam-especializacao-em-sociologia-e-direito-2027",
+      "programa": "Especialização em Sociologia e Direito",
+      "area": "ciencias-sociais",
+      "instituicao": "Universidade Federal do Amazonas (UFAM)",
+      "esfera": "federal",
+      "niveis": [
+        "especializacao"
+      ],
+      "ingresso": "2027",
+      "inscricoesDe": null,
+      "inscricoesAte": "2027-01-08",
+      "link": "https://ufam.edu.br/noticias/8158-inscricoes-abertas-para-processo-seletivo-da-especializacao-em-sociologia-e-direito.html",
+      "fonte": "Portal oficial da Universidade Federal do Amazonas (UFAM). Achado com Gemini em 09/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-do-cariri-ufca-programa-de-pos-graduacao-em-desenvolvimento-regional-sustentavel-proder-ufca-2027-0",
+      "programa": "Programa de Pós-Graduação em Desenvolvimento Regional Sustentável (Proder/UFCA)",
+      "area": "meio-ambiente",
+      "instituicao": "Universidade Federal do Cariri (UFCA)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "2027-03",
+      "inscricoesDe": "2026-12-08",
+      "inscricoesAte": "2027-01-18",
+      "link": "https://www.ufca.edu.br/noticias/aberta-selecao-para-o-mestrado-em-desenvolvimento-regional-sustentavel-da-ufca-inscricoes-seguem-ate-18-de-janeiro-de-2027/",
+      "fonte": "Portal da UFCA. Achado com Gemini em 09/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
