@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-09",
+  "conferidoEm": "2026-12-10",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -1027,6 +1027,21 @@
       "inscricoesAte": "2027-01-18",
       "link": "https://www.ufca.edu.br/noticias/aberta-selecao-para-o-mestrado-em-desenvolvimento-regional-sustentavel-da-ufca-inscricoes-seguem-ate-18-de-janeiro-de-2027/",
       "fonte": "Portal da UFCA. Achado com Gemini em 09/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "if-goiano-mestrado-em-administracao-campus-rio-verde-2027-1",
+      "programa": "Mestrado em Administração (Campus Rio Verde)",
+      "area": "administracao",
+      "instituicao": "IF Goiano",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "2027.1",
+      "inscricoesDe": "2026-12-07",
+      "inscricoesAte": "2027-02-05",
+      "link": "https://ifgoiano.edu.br/home/index.php/ultimas-noticias/31771-if-goiano-retifica-edital-de-selecao-para-mestrado-e-doutorado.html",
+      "fonte": "IF Goiano (Edital nº 32/2026). Achado com Gemini em 10/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
