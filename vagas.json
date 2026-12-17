@@ -1,21 +1,6 @@
 {
-  "conferidoEm": "2026-12-16",
+  "conferidoEm": "2026-12-17",
   "vagas": [
-    {
-      "id": "un-habitat-programme-management-officer-human-settlements-p4-2026-12-02",
-      "titulo": "Programme Management Officer, Human Settlements, P4",
-      "organizacao": "UN-Habitat",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Quadro Profissional Internacional, nível P-4",
-      "nota": "P-4 indica posto de carreira internacional profissional sênior do Secretariado da ONU.",
-      "link": "https://careers.un.org/jobSearchDescription/285083",
-      "fonte": "Portal oficial de carreiras das Nações Unidas (careers.un.org). Achada com Gemini em 01/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-01"
-    },
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
       "titulo": "Estagiário de Direito | Direito Administrativo e Regulatório",
@@ -30,21 +15,6 @@
       "link": "https://tozzinifreire.gupy.io/jobs/12778650?jobBoardSource=gupy_public_page",
       "fonte": "Página oficial de carreiras do TozziniFreire Advogados no Gupy (tozzinifreire.gupy.io). Achada com Gemini em 01/11/2026; confira no anúncio",
       "vistaEm": "2026-11-01"
-    },
-    {
-      "id": "brz-advogados-advogado-a-junior-relacoes-governamentais-2026-11-02",
-      "titulo": "Advogado(a) Júnior - Relações Governamentais",
-      "organizacao": "BRZ Advogados",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de associado / efetivo",
-      "nota": "Atuação em relações governamentais, monitoramento legislativo, análise regulatória e interação institucional em Brasília.",
-      "link": "https://brz.gupy.io/",
-      "fonte": "Página oficial de carreiras do BRZ Advogados no Gupy (brz.gupy.io). Achada com Gemini em 02/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-02"
     },
     {
       "id": "vivo-analista-de-importacao-pleno-2026-11-07",
@@ -842,21 +812,6 @@
       "vistaEm": "2026-11-24"
     },
     {
-      "id": "centro-brasileiro-de-relacoes-internacionais-cebri-gestor-a-de-programas-2026-12-02",
-      "titulo": "Gestor(a) de Programas",
-      "organizacao": "Centro Brasileiro de Relações Internacionais (CEBRI)",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "PJ",
-      "nota": "Exige graduação em RI, Ciência Política, Economia, Comunicação ou áreas afins, fluência em inglês e experiência em gestão de projetos e elaboração de policy briefs e notas conceituais.",
-      "link": "https://cebri.org/media/docs/Divulgao_Gestor_de_Programas.pdf",
-      "fonte": "Edital oficial de processo seletivo publicado no portal do CEBRI com prazo de candidatura até 2 de dezembro de 2026. Achada com Gemini em 24/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-24"
-    },
-    {
       "id": "escola-de-relacoes-internacionais-da-fundacao-getulio-vargas-fgv-ri-professor-adjunto-relacoes-internacionais-2027-01-22",
       "titulo": "Professor Adjunto (Relações Internacionais)",
       "organizacao": "Escola de Relações Internacionais da Fundação Getulio Vargas (FGV RI)",
@@ -1472,21 +1427,6 @@
       "vistaEm": "2026-11-25"
     },
     {
-      "id": "ministerio-das-relacoes-exteriores-mre-embaixada-do-brasil-em-atenas-auxiliar-de-apoio-a-residencia-oficial-residence-su",
-      "titulo": "Auxiliar de Apoio à Residência Oficial (Residence Support Assistant)",
-      "organizacao": "Ministério das Relações Exteriores (MRE) - Embaixada do Brasil em Atenas",
-      "campo": "diplomacia",
-      "tipo": "outro",
-      "local": "Atenas, Grécia",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Temporário (12 meses, regido pela legislação grega)",
-      "nota": "Contratação local temporária na Embaixada em Atenas; exige cidadania grega ou visto válido de trabalho na Grécia.",
-      "link": "https://www.gov.br/mre/pt-br/embaixada-atenas/edital",
-      "fonte": "Edital oficial da Embaixada do Brasil em Atenas no portal gov.br estabelece prazo de inscrição por e-mail até 02/12/2026. Achada com Gemini em 25/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-25"
-    },
-    {
       "id": "prefeitura-municipal-de-contagem-economista-jornalista-publicitario-relacoes-publicas-sociologo-e-auditor-de-controle-in",
       "titulo": "Economista, Jornalista, Publicitário, Relações Públicas, Sociólogo e Auditor de Controle Interno - Direito (Edital nº 01/2026)",
       "organizacao": "Prefeitura Municipal de Contagem",
@@ -2009,21 +1949,6 @@
       "nota": "1 vaga para Economista (Nível E); inscrições de 19/11/2026 a 21/12/2026 às 17h pela Fundatec; taxa de R$ 120,00.",
       "link": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1138",
       "fonte": "Portal oficial da Fundatec e notícia oficial do IFFar confirmam inscrições abertas até 21/12/2026. Achada com Gemini em 26/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-26"
-    },
-    {
-      "id": "universidade-estadual-paulista-unesp-campus-de-araraquara-fclar-professor-substituto-departamento-de-economia-edital-n-3",
-      "titulo": "Professor Substituto – Departamento de Economia (Edital nº 300/2026)",
-      "organizacao": "Universidade Estadual Paulista (UNESP) – Câmpus de Araraquara (FCLAr)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Araraquara, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "CLT (temporário, 12 horas semanais)",
-      "nota": "2 vagas na subárea de Economia (disciplinas História do Brasil e Economia Brasileira); inscrições de 18/11/2026 até 02/12/2026 às 17h.",
-      "link": "https://inscricoes.unesp.br/",
-      "fonte": "Portal oficial de inscrições de concursos da UNESP confirma prazo aberto até 02/12/2026. Achada com Gemini em 26/11/2026; confira no anúncio",
       "vistaEm": "2026-11-26"
     },
     {
@@ -2564,21 +2489,6 @@
       "nota": "Aberto a recém-doutores ou doutorandos no último ano de países-membros (inclui Brasil), menores de 34 anos.",
       "link": "https://imf.wd5.myworkdayjobs.com/en-US/IMF/job/Economist-Program-2027_26-R9861",
       "fonte": "Portal Workday oficial do FMI. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
-      "id": "banco-mundial-practice-manager-farming-and-agribusiness-lcr-2026-12-02",
-      "titulo": "Practice Manager, Farming and Agribusiness, LCR",
-      "organizacao": "Banco Mundial",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Open-Ended Staff (GH, Recrutamento Internacional)",
-      "nota": "Recrutamento internacional para América Latina e Caribe (LCR); exige inglês e espanhol, com português desejável.",
-      "link": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39435?c=worldbankgroup&cfdd%5B0%5D%5Bid%5D=13&cfdd%5B0%5D%5Boptions%5D%5B0%5D=16&date=WithinSevenDays",
-      "fonte": "Portal oficial de carreiras do Banco Mundial (CSOD). Achada com Gemini em 27/11/2026; confira no anúncio",
       "vistaEm": "2026-11-27"
     },
     {
@@ -3527,21 +3437,6 @@
       "vistaEm": "2026-11-28"
     },
     {
-      "id": "the-global-fund-program-delivery-specialist-sustainability-and-transition-gmd-gl-d-2026-12-02",
-      "titulo": "Program Delivery Specialist, Sustainability and Transition (GMD - GL D)",
-      "organizacao": "The Global Fund",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Genebra, Suíça",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Temporário (até dezembro de 2027)",
-      "nota": "Exige inglês e francês fluentes; português é considerado diferencial.",
-      "link": "https://theglobalfund.wd1.myworkdayjobs.com/external/job/Geneva/Program-Delivery-Specialist--Sustainability-and-Transition--GMD---GL-D---Temporary-until-December-2027---French-Speaking_JR4791",
-      "fonte": "Portal Workday oficial do The Global Fund. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
       "id": "the-global-fund-legal-counsel-gl-d-2026-11-28",
       "titulo": "Legal Counsel (GL D)",
       "organizacao": "The Global Fund",
@@ -3707,21 +3602,6 @@
       "vistaEm": "2026-11-28"
     },
     {
-      "id": "enel-brasil-tecnico-de-manutencao-pleno-arinos-mg-2026-12-02",
-      "titulo": "Técnico de Manutenção Pleno - Arinos (MG)",
-      "organizacao": "Enel Brasil",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "Arinos, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Efetivo (Permanent)",
-      "nota": "Área de Energias Renováveis (Usina Fotovoltaica Arinos).",
-      "link": "https://jobs.enel.com/en_US/careers/JobDetail/24290?team=RenewableEnergies",
-      "fonte": "Portal oficial Enel Careers. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
       "id": "enel-brasil-eletricista-senior-macae-rj-2026-12-24",
       "titulo": "Eletricista Sênior - Macaé (RJ)",
       "organizacao": "Enel Brasil",
@@ -3809,21 +3689,6 @@
       "nota": "Também elegível para PcD; atuação presencial na unidade de São José dos Campos.",
       "link": "https://embraer.izirh.io/",
       "fonte": "Portal oficial Embraer Carreiras (Izirh). Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
-      "id": "un-habitat-onu-habitat-information-assistant-id-289123-2026-12-02",
-      "titulo": "Information Assistant (ID 289123)",
-      "organizacao": "UN-Habitat (ONU-Habitat)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Consultoria / Individual Contractor (CON)",
-      "nota": "Consultoria vinculada ao escritório do ONU-Habitat no Rio de Janeiro; prazo até 02/12/2026.",
-      "link": "https://careers.un.org/jobSearchDescription/289123?language=en",
-      "fonte": "Portal oficial UN Careers. Achada com Gemini em 28/11/2026; confira no anúncio",
       "vistaEm": "2026-11-28"
     },
     {
@@ -3917,21 +3782,6 @@
       "vistaEm": "2026-11-29"
     },
     {
-      "id": "onu-habitat-rolac-information-assistant-2026-12-02",
-      "titulo": "Information Assistant",
-      "organizacao": "ONU-Habitat (ROLAC)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Consultor / Individual Contractor (CON)",
-      "nota": "Vaga de consultoria lotada no Rio de Janeiro (ID 289123).",
-      "link": "https://careers.un.org/jobSearchDescription/289123",
-      "fonte": "Portal oficial UN Careers. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
       "id": "pma-wfp-brasil-communications-officer-no-a-2026-12-03",
       "titulo": "Communications Officer, NO-A",
       "organizacao": "PMA / WFP Brasil",
@@ -3989,36 +3839,6 @@
       "nota": "3 vagas exclusivas para cidadãos brasileiros com graduação e fluência em japonês (JLPT N2/N1).",
       "link": "https://www.br.emb-japan.go.jp/itpr_pt/jet_cir_regulamento.html",
       "fonte": "Portal oficial da Embaixada do Japão no Brasil. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
-      "id": "conselho-administrativo-de-defesa-economica-cade-processo-seletivo-para-duas-vagas-na-corregedoria-2026-12-02",
-      "titulo": "Processo Seletivo para duas vagas na Corregedoria",
-      "organizacao": "Conselho Administrativo de Defesa Econômica (CADE)",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Movimentação de servidores públicos efetivos e empregados públicos (40h semanais)",
-      "nota": "2 vagas de nível superior para atuação em PAD, PAR, IPS, integridade e pareceres.",
-      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-processo-seletivo-para-duas-vagas-na-corregedoria",
-      "fonte": "Portal oficial Gov.br / CADE. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
-      "id": "ministerio-das-relacoes-exteriores-embaixada-do-brasil-em-doha-processo-seletivo-01-2026-contratacao-local-2026-12-02",
-      "titulo": "Processo Seletivo 01/2026 — Contratação Local",
-      "organizacao": "Ministério das Relações Exteriores (Embaixada do Brasil em Doha)",
-      "campo": "diplomacia",
-      "tipo": "efetivo",
-      "local": "Doha, Catar",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Contratação local",
-      "nota": "Inscrições abertas de 12/11/2026 a 02/12/2026; consultar edital oficial para requisitos.",
-      "link": "https://www.gov.br/mre/pt-br/embaixada-doha/administracao/selection-process-01-2026-processo-seletivo-01-2026",
-      "fonte": "Portal oficial Gov.br / MRE. Achada com Gemini em 29/11/2026; confira no anúncio",
       "vistaEm": "2026-11-29"
     },
     {
@@ -4559,21 +4379,6 @@
       "nota": "Inscrições abrem hoje (30/11/2026, às 16h) até 29/12/2026. 12 vagas imediatas, incluindo Analista de Conteúdo e IA e Procurador Jurídico.",
       "link": "https://conhecimento.fgv.br/concursos/cropr",
       "fonte": "Portal oficial da banca FGV Conhecimento. Achada com Gemini em 30/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-30"
-    },
-    {
-      "id": "camara-dos-deputados-programa-de-estagio-universitario-da-camara-dos-deputados-administracao-e-design-2026-12-02",
-      "titulo": "Programa de Estágio Universitário da Câmara dos Deputados (Administração e Design)",
-      "organizacao": "Câmara dos Deputados",
-      "campo": "analise",
-      "tipo": "estagio",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Estágio (1 ano prorrogável, 4h/dia)",
-      "nota": "Vagas abertas até 02/12/2026 para Administração e Design; bolsa de R$ 1.500,00.",
-      "link": "https://www2.camara.leg.br/a-camara/programas-institucionais/experiencias-presenciais/estagio-universitario/vagas-de-estagio-disponiveis",
-      "fonte": "Portal oficial da Câmara dos Deputados. Achada com Gemini em 30/11/2026; confira no anúncio",
       "vistaEm": "2026-11-30"
     },
     {
@@ -5609,21 +5414,6 @@
       "nota": "Apoio à comunicação institucional da Representação da FAO no Brasil.",
       "link": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=4026779&lang=en",
       "fonte": "FAO Jobs. Achada com Gemini em 02/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-02"
-    },
-    {
-      "id": "cepal-population-affairs-officer-p3-2026-12-02",
-      "titulo": "Population Affairs Officer, P3",
-      "organizacao": "CEPAL",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Santiago, Chile (aceita candidatos internacionais)",
-      "remoto": false,
-      "prazo": "2026-12-02",
-      "contrato": "Temporário (P-3)",
-      "nota": "Cargo temporário na sede da CEPAL em Santiago; prazo encerra hoje (2026-12-02).",
-      "link": "https://www.cepal.org/pt-br/emprego",
-      "fonte": "Portal de Emprego da CEPAL. Achada com Gemini em 02/12/2026; confira no anúncio",
       "vistaEm": "2026-12-02"
     },
     {
@@ -13695,6 +13485,66 @@
       "link": "https://jobs.iadb.org/job/IDB-Invest-Financial-Analyst-Consultant-Infra-&-Energy-Southern-Cone-Region/3855-en_US/",
       "fonte": "Jobs @ IDB. Achada com Gemini em 16/12/2026; confira no anúncio",
       "vistaEm": "2026-12-16"
+    },
+    {
+      "id": "msc-estagio-em-administracao-comercio-exterior-logistica-relacoes-internacionais-msc-2027-02-14",
+      "titulo": "Estágio em ADMINISTRAÇÃO, COMÉRCIO EXTERIOR, LOGÍSTICA, RELAÇÕES INTERNACIONAIS - MSC",
+      "organizacao": "MSC",
+      "campo": "comercio-exterior",
+      "tipo": "estagio",
+      "local": "São Paulo - SP",
+      "remoto": false,
+      "prazo": "2027-02-14",
+      "contrato": "Estágio",
+      "nota": "Publicada em 2026-12-16 via Via de Acesso/Gupy. Bolsa auxílio de R$ 1.870,20. Área de Sales (Import & Export).",
+      "link": "https://viadeacesso.gupy.io/job/eyJqb2JJZCI6MTMwNDA3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy (Via de Acesso / MSC). Achada com Gemini em 17/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-17"
+    },
+    {
+      "id": "dms-logistics-dms-log-ocean-operations-intern-programa-de-estagio-2027-03-31",
+      "titulo": "DMS LOG | Ocean Operations Intern | Programa de Estágio",
+      "organizacao": "DMS Logistics",
+      "campo": "comercio-exterior",
+      "tipo": "estagio",
+      "local": "Santos - SP",
+      "remoto": true,
+      "prazo": "2027-03-31",
+      "contrato": "Estágio",
+      "nota": "Modelo híbrido (2 a 3 vezes presencial em Santos/SP). Publicada em 2026-12-16.",
+      "link": "https://dmslog.gupy.io/job/eyJqb2JJZCI6MTMwMDkxMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy (DMS Logistics). Achada com Gemini em 17/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-17"
+    },
+    {
+      "id": "dms-logistics-dms-log-ocean-operations-intern-operations-2026-12-17",
+      "titulo": "DMS LOG | Ocean Operations Intern | Operations",
+      "organizacao": "DMS Logistics",
+      "campo": "comercio-exterior",
+      "tipo": "estagio",
+      "local": "Santos - SP",
+      "remoto": true,
+      "prazo": null,
+      "contrato": "Estágio",
+      "nota": "Modelo híbrido; exige graduação em Administração, Comércio Exterior, Relações Internacionais ou Defesa e Estratégia Internacional.",
+      "link": "https://dmslog.gupy.io/jobs/12881566?jobBoardSource=gupy_public_page",
+      "fonte": "Gupy (DMS Logistics). Achada com Gemini em 17/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-17"
+    },
+    {
+      "id": "funbio-fundo-brasileiro-para-a-biodiversidade-consultoria-pj-elaboracao-de-plano-de-protecao-do-parque-estadual-guajara-",
+      "titulo": "Consultoria PJ — Elaboração de Plano de Proteção do Parque Estadual Guajará Mirim (Carta Convite nº 240/2026)",
+      "organizacao": "FUNBIO (Fundo Brasileiro para a Biodiversidade)",
+      "campo": "analise",
+      "tipo": "consultoria",
+      "local": "Rondônia / Território nacional",
+      "remoto": false,
+      "prazo": "2026-12-17",
+      "contrato": "Serviço Especializado Pessoa Jurídica (não aceita MEI)",
+      "nota": "Cotação nº 0173-11/26 (Fundo de Transição do ARPA). Prazo encerra em 17/12/2026 às 17:00h.",
+      "link": "https://www.funbio.org.br/compras_contratacoes/funbio-publica-carta-convite-para-contratacao-de-consultoria-pessoa-juridica-especializada-para-elaboracao-de-plano-de-protecao-do-parque-estadual-guajara-mirim/",
+      "fonte": "FUNBIO. Achada com Gemini em 17/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-17"
     }
   ]
 }
