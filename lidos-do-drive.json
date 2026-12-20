@@ -1135,6 +1135,30 @@
       "lidoEm": "2026-12-19",
       "adicionadas": 0,
       "recusadas": 0
+    },
+    {
+      "id": "1gmeeC8haPRnezyA38BnM2lsaaGGd7VcwhH2BU_K0MSc",
+      "titulo": "HUBRI vagas-todas 2026-12-20",
+      "modificadoEm": "2026-12-20T08:28:45.827Z",
+      "lidoEm": "2026-12-20",
+      "adicionadas": 0,
+      "recusadas": 3
+    },
+    {
+      "id": "1pHQV4CVzg7LkLufg-ZOq1T_7Ol9nhP38cnrRy-n_iYQ",
+      "titulo": "HUBRI vagas-consultorias 2026-12-20",
+      "modificadoEm": "2026-12-20T08:30:02.349Z",
+      "lidoEm": "2026-12-20",
+      "adicionadas": 0,
+      "recusadas": 0
+    },
+    {
+      "id": "1pQjUBNacATBuMFCmKoxzyQ6ghqpavviiko-644bO7Rc",
+      "titulo": "HUBRI selecoes-pos 2026-12-20",
+      "modificadoEm": "2026-12-20T08:30:26.174Z",
+      "lidoEm": "2026-12-20",
+      "adicionadas": 0,
+      "recusadas": 0
     }
   ]
 }
