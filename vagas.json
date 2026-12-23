@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-22",
+  "conferidoEm": "2026-12-23",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -587,21 +587,6 @@
       "vistaEm": "2026-11-24"
     },
     {
-      "id": "conservacao-internacional-brasil-consultoria-para-elaboracao-de-proposta-de-projeto-ao-fundo-amazonia-sociobioeconomia-a",
-      "titulo": "Consultoria para elaboração de proposta de projeto ao Fundo Amazônia (sociobioeconomia amazônica)",
-      "organizacao": "Conservação Internacional Brasil",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": null,
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Consultoria",
-      "nota": "Elaboração de proposta de projeto ao Fundo Amazônia para fortalecimento de organizações, negócios e ecossistemas territoriais da sociobioeconomia amazônica.",
-      "link": "https://brasil.conservation.org/oportunidades",
-      "fonte": "Página oficial de oportunidades da Conservação Internacional Brasil com data limite em 2026-12-08. Achada com Gemini em 24/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-24"
-    },
-    {
       "id": "acao-da-cidadania-analista-junior-de-captacao-de-recursos-com-pessoa-fisica-2026-11-24",
       "titulo": "Analista Júnior de Captação de Recursos com Pessoa Física",
       "organizacao": "Ação da Cidadania",
@@ -1004,21 +989,6 @@
       "nota": "Atuação presencial com modelagem econômico-financeira e interface direta com Trading e Trade Finance; aceita formação em Economia ou Comércio Exterior e exige inglês avançado/fluente.",
       "link": "https://genteraizen.gupy.io/jobs/12832046",
       "fonte": "Vaga oficial na Gupy da Raízen publicada em 11/11/2026 com inscrições abertas até 03/01/2027. Achada com Gemini em 24/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-24"
-    },
-    {
-      "id": "csn-companhia-siderurgica-nacional-estagiario-planejamento-tributario-mercado-externo-exportacao-2026-12-08",
-      "titulo": "Estagiário – Planejamento Tributário (Mercado Externo / Exportação)",
-      "organizacao": "CSN (Companhia Siderúrgica Nacional)",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Estágio",
-      "nota": "Atuação presencial com cobrança de clientes no Mercado Externo e análise de cartas de crédito de exportação; aceita graduação em Economia, Comércio Exterior ou Administração.",
-      "link": "https://csn.gupy.io/jobs/12634672?jobBoardSource=gupy_public_page",
-      "fonte": "Vaga oficial na Gupy da CSN publicada em 10/11/2026 com inscrições abertas até 08/12/2026. Achada com Gemini em 24/11/2026; confira no anúncio",
       "vistaEm": "2026-11-24"
     },
     {
@@ -2117,36 +2087,6 @@
       "vistaEm": "2026-11-27"
     },
     {
-      "id": "unfpa-consultoria-especialista-senior-projeto-de-cooperacao-tecnica-internacional-viver-com-dignidade-2026-12-08",
-      "titulo": "Consultoria - Especialista Sênior (Projeto de Cooperação Técnica Internacional Viver com Dignidade)",
-      "organizacao": "UNFPA",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Consultoria Individual (IC)",
-      "nota": "Projeto conjunto UNFPA e Ministério da Saúde.",
-      "link": "https://brazil.unfpa.org/pt-br/vacancies/consultoria-especialista-s%C3%AAnior-no-%C3%A2mbito-do-projeto-de-coopera%C3%A7%C3%A3o-t%C3%A9cnica-internacional-",
-      "fonte": "Portal oficial do UNFPA Brasil. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
-      "id": "delegacao-da-uniao-europeia-no-brasil-eeas-press-and-information-officer-2026-12-08",
-      "titulo": "Press and Information Officer",
-      "organizacao": "Delegação da União Europeia no Brasil (EEAS)",
-      "campo": "comunicacao",
-      "tipo": "efetivo",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Local Agent (Group I, salário base mínimo R$ 21.997)",
-      "nota": "Exige graduação em Jornalismo, Comunicação, RI ou afins, 5 anos de experiência, português e inglês C1.",
-      "link": "https://www.eeas.europa.eu/delegations/brazil/european-union-delegation-brazil-looking-press-and-information-officer_en?s=191",
-      "fonte": "Portal oficial da Delegação da União Europeia no Brasil (EEAS). Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
       "id": "banco-do-estado-do-espirito-santo-banestes-analista-economico-financeiro-analista-de-comunicacao-e-outros-cargos-edital-",
       "titulo": "Analista Econômico-Financeiro, Analista de Comunicação e outros cargos (Edital nº 001/2027)",
       "organizacao": "Banco do Estado do Espírito Santo (BANESTES)",
@@ -2714,21 +2654,6 @@
       "nota": "Listada como ativa no portal oficial Workday do WFP para o escritório de Brasília.",
       "link": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings?q=Associate%20Programme",
       "fonte": "Portal Workday oficial do WFP. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
-      "id": "bid-idb-invest-idb-invest-financial-instrument-accounting-consultant-3782-2026-12-08",
-      "titulo": "IDB Invest - Financial Instrument Accounting Consultant (3782)",
-      "organizacao": "BID (IDB Invest)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasil",
-      "remoto": true,
-      "prazo": "2026-12-08",
-      "contrato": "Local Remote Consultant (24 meses, prorrogável até 48)",
-      "nota": "Atuação 100% remota a partir de país com escritório do Grupo BID (inclui Brasil); exige CPA ou CFA e inglês.",
-      "link": "https://jobs.iadb.org/job/IDB-Invest-Financial-Instrument-Accounting-Consultant/3782-en_US",
-      "fonte": "Portal oficial IDB Group Careers. Achada com Gemini em 28/11/2026; confira no anúncio",
       "vistaEm": "2026-11-28"
     },
     {
@@ -3314,21 +3239,6 @@
       "nota": "Pesquisa empírica em Direito, NLP/machine learning e uso de dados na administração pública.",
       "link": "https://oportunidades.fapesp.br/10059/",
       "fonte": "Portal oficial Oportunidades FAPESP. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
-      "id": "cnpq-petrobras-chamada-publica-cnpq-petrobras-n-31-2026-projeto-inspiracao-2026-12-08",
-      "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 – Projeto InspirAÇÃO",
-      "organizacao": "CNPq / Petrobras",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Brasil",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Fomento institucional / Bolsas CNPq (ATP-B)",
-      "nota": "Submissão de propostas por IES e ICTs de 26/10/2026 a 08/12/2026.",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
-      "fonte": "Portal oficial do CNPq. Achada com Gemini em 29/11/2026; confira no anúncio",
       "vistaEm": "2026-11-29"
     },
     {
@@ -5252,21 +5162,6 @@
       "vistaEm": "2026-12-03"
     },
     {
-      "id": "onu-habitat-un-habitat-programme-coordinator-2026-12-08",
-      "titulo": "Programme Coordinator",
-      "organizacao": "ONU-Habitat (UN-Habitat)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Rio de Janeiro, RJ",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Consultant (CON)",
-      "nota": "Escritório Regional para América Latina e Caribe (ROLAC) no Rio de Janeiro.",
-      "link": "https://careers.un.org/jobSearchDescription/289539",
-      "fonte": "UN Careers. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "onu-unoosa-intern-public-information-2026-12-13",
       "titulo": "Intern - Public Information",
       "organizacao": "ONU (UNOOSA)",
@@ -5293,21 +5188,6 @@
       "contrato": "Staff nacional (36 meses iniciais, renovável)",
       "nota": "Exige mestrado, 6+ anos de exp., português e inglês.",
       "link": "https://jobs.iadb.org/job/Especialista-L%C3%ADder-Local-em-Transportes-INETSP/3809-en_US",
-      "fonte": "Jobs @ IDB. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "bid-invest-idb-invest-general-manager-ceo-inter-american-investment-corporation-idb-invest-2026-12-08",
-      "titulo": "General Manager (CEO) Inter-American Investment Corporation (IDB Invest)",
-      "organizacao": "BID Invest (IDB Invest)",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Executivo internacional",
-      "nota": "Posição executiva máxima do BID Invest, aberta a nacionais dos países membros.",
-      "link": "https://jobs.iadb.org/job/General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29/3811-en_US/",
       "fonte": "Jobs @ IDB. Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
@@ -6812,21 +6692,6 @@
       "vistaEm": "2026-12-06"
     },
     {
-      "id": "unfpa-brasil-consultoria-especialista-senior-no-ambito-do-projeto-viver-com-dignidade-saude-sexual-e-reprodutiva-unfpa-m",
-      "titulo": "Consultoria - Especialista Sênior no âmbito do Projeto 'Viver com Dignidade' (Saúde Sexual e Reprodutiva - UNFPA/MS)",
-      "organizacao": "UNFPA Brasil",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Consultoria Individual (IC)",
-      "nota": "Cooperação técnica internacional entre UNFPA e Ministério da Saúde.",
-      "link": "https://brazil.unfpa.org/pt-br/vacancies",
-      "fonte": "UNFPA Brasil. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
       "id": "unv-acnur-brasil-protection-associate-technical-support-to-the-mjps-2026-12-11",
       "titulo": "Protection Associate Technical Support to the MJPS",
       "organizacao": "UNV / ACNUR Brasil",
@@ -6959,21 +6824,6 @@
       "nota": "Para estudantes de Relações Internacionais, Letras Inglês ou Direito a partir do 4º semestre; apoio em eventos internacionais e processos SEI.",
       "link": "https://www.gov.br/mma/pt-br/acesso-a-informacao/oportunidades-de-estagio/oportunidade-de-estagio-2026/vagas-abertas/VAGA-3184",
       "fonte": "Ministério do Meio Ambiente e Mudança do Clima. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "secretaria-de-relacoes-internacionais-da-ufg-sri-ufg-e-ceia-ufg-bolsa-de-pesquisa-em-internacionalizacao-edital-unificad",
-      "titulo": "Bolsa de Pesquisa em Internacionalização - Edital Unificado nº 01/2026 (SRI/CEIA)",
-      "organizacao": "Secretaria de Relações Internacionais da UFG (SRI/UFG) e CEIA/UFG",
-      "campo": "academia",
-      "tipo": "estagio",
-      "local": "Goiânia, GO",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "Bolsa de pesquisa",
-      "nota": "Seleção de 2 estudantes do curso de Bacharelado em Relações Internacionais da UFG para atuação em projetos de internacionalização.",
-      "link": "https://sri.ufg.br/n/206542-edital-unificado-n-01-2026-sri-ceia",
-      "fonte": "SRI/UFG. Achada com Gemini em 06/12/2026; confira no anúncio",
       "vistaEm": "2026-12-06"
     },
     {
@@ -7244,21 +7094,6 @@
       "nota": "Monitoramento e Avaliação em saúde pública junto às equipes de país; espanhol e/ou francês desejáveis.",
       "link": "https://theglobalfund.wd1.myworkdayjobs.com/en-US/External/job/Geneva/Specialist--Public-Health-and-M-E---GL-D---Temporary-until-December-2027---French-and-or-Spanish-Desirable_JR4810-1",
       "fonte": "The Global Fund (Workday). Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "rnp-rede-nacional-de-ensino-e-pesquisa-analista-de-seguranca-da-informacao-sr-brasilia-df-2026-12-08",
-      "titulo": "Analista de Segurança da Informação Sr (Brasília/DF)",
-      "organizacao": "RNP (Rede Nacional de Ensino e Pesquisa)",
-      "campo": "seguranca",
-      "tipo": "efetivo",
-      "local": "Brasília, DF (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-08",
-      "contrato": "CLT",
-      "nota": "Vagas similares também para Campinas/SP e Rio de Janeiro/RJ; Organização Social vinculada ao MCTI com cooperação internacional.",
-      "link": "https://rnp.gupy.io/job/eyJqb2JJZCI6MTI5NjAwNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "RNP (Gupy). Achada com Gemini em 06/12/2026; confira no anúncio",
       "vistaEm": "2026-12-06"
     },
     {
@@ -12780,6 +12615,36 @@
       "link": "https://www.funbio.org.br/compras_contratacoes/funbio-publica-carta-convite-para-contratacao-de-servico-especializado-pessoa-fisica-para-fortalecer-os-grupos-gestores-estaduais-gge-especialmente-no-que-se-refere-a-organizacao-ao-planejamento-e-3/",
       "fonte": "FUNBIO. Achada com Gemini em 21/12/2026; confira no anúncio",
       "vistaEm": "2026-12-21"
+    },
+    {
+      "id": "conservacao-internacional-brasil-aviso-especifico-de-aquisicao-et-n-57944-fy27-br-ci-584450-go-rfq-2026-12-23",
+      "titulo": "Aviso Específico de Aquisição - ET Nº 57944/FY27 - BR-CI-584450-GO-RFQ",
+      "organizacao": "Conservação Internacional Brasil",
+      "campo": "analise",
+      "tipo": "consultoria",
+      "local": "Brasil",
+      "remoto": false,
+      "prazo": "2026-12-23",
+      "contrato": "Aquisição / Edital (RFQ)",
+      "nota": "Chamada de contratação publicada no portal oficial de oportunidades.",
+      "link": "https://brasil.conservation.org/oportunidades",
+      "fonte": "Portal oficial CI-Brasil. Achada com Gemini em 23/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-23"
+    },
+    {
+      "id": "unfpa-brasil-consultoria-especialista-senior-projeto-viver-com-dignidade-2026-12-23",
+      "titulo": "Consultoria - Especialista Sênior (Projeto Viver com Dignidade)",
+      "organizacao": "UNFPA Brasil",
+      "campo": "organismos",
+      "tipo": "consultoria",
+      "local": "Brasília, DF, Brasil",
+      "remoto": false,
+      "prazo": null,
+      "contrato": "Consultoria Individual (IC)",
+      "nota": "Publicada em 2026-12-08 no portal oficial do UNFPA Brasil.",
+      "link": "https://brazil.unfpa.org/pt-br/vacancies/consultoria-especialista-s%C3%AAnior-no-%C3%A2mbito-do-projeto-de-coopera%C3%A7%C3%A3o-t%C3%A9cnica-internacional-",
+      "fonte": "UNFPA Brasil. Achada com Gemini em 23/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-23"
     }
   ]
 }
