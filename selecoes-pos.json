@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-10",
+  "conferidoEm": "2026-12-24",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -1042,6 +1042,21 @@
       "inscricoesAte": "2027-02-05",
       "link": "https://ifgoiano.edu.br/home/index.php/ultimas-noticias/31771-if-goiano-retifica-edital-de-selecao-para-mestrado-e-doutorado.html",
       "fonte": "IF Goiano (Edital nº 32/2026). Achado com Gemini em 10/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-do-abc-ufabc-programa-de-pos-graduacao-em-politicas-publicas-ppu-fluxo-continuo-2025-2027-alunos-re",
+      "programa": "Programa de Pós-Graduação em Políticas Públicas (PPU) — Fluxo Contínuo 2025-2027 (Alunos Regulares - Mestrado)",
+      "area": "politicas-publicas",
+      "instituicao": "Universidade Federal do ABC (UFABC)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "Fluxo contínuo 2025-2027",
+      "inscricoesDe": "2025-06-25",
+      "inscricoesAte": "2027-12-31",
+      "link": "https://sig.ufabc.edu.br/sigaa/public/programa/processo_seletivo.jsf?lc=pt_BR&id=217",
+      "fonte": "Portal de Programas de Pós-Graduação da UFABC (SIGAA). Achado com Gemini em 24/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
