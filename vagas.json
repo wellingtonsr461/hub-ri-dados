@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-25",
+  "conferidoEm": "2026-12-26",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -1547,21 +1547,6 @@
       "vistaEm": "2026-11-25"
     },
     {
-      "id": "reuters-reuters-news-internship-program-2027-rio-de-janeiro-2026-12-11",
-      "titulo": "Reuters News Internship Program 2027 - Rio de Janeiro",
-      "organizacao": "Reuters",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Estágio remunerado (12 semanas, início em junho de 2027)",
-      "nota": "Estágio híbrido na redação da Reuters no Rio de Janeiro com foco em jornalismo em vídeo, política e finanças; exige inglês básico e elegibilidade para trabalhar no Brasil.",
-      "link": "https://thomsonreuters.wd5.myworkdayjobs.com/pt-BR/External_Career_Site/job/Reuters-News-Internship-Program-2027---Rio-de-Janeiro_JREQ204986",
-      "fonte": "Portal oficial de carreiras da Thomson Reuters no Workday. Achada com Gemini em 25/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-25"
-    },
-    {
       "id": "ministerio-da-saude-analista-de-dados-e-controle-de-qualidade-edital-n-1-2026-processo-seletivo-simplificado-2026-12-14",
       "titulo": "Analista de Dados e Controle de Qualidade (Edital nº 1/2026 - Processo Seletivo Simplificado)",
       "organizacao": "Ministério da Saúde",
@@ -1682,21 +1667,6 @@
       "vistaEm": "2026-11-26"
     },
     {
-      "id": "fgv-eaesp-faculdade-de-saude-publica-da-usp-fsp-usp-bolsa-de-pos-doutorado-fapesp-projeto-reach-nexus-clima-saude-e-poli",
-      "titulo": "Bolsa de Pós-Doutorado FAPESP — Projeto REACH-Nexus (Clima, Saúde e Políticas Públicas)",
-      "organizacao": "FGV EAESP / Faculdade de Saúde Pública da USP (FSP-USP)",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Bolsa FAPESP de Pós-Doutorado (R$ 12.570,00/mês, dedicação integral)",
-      "nota": "Atuação presencial e híbrida em São Paulo em modelagem participativa, justiça climática e subsídios para políticas públicas; exige doutorado há menos de 7 anos.",
-      "link": "https://eaesp.fgv.br/noticias/oportunidade-de-pos-doutorado-projeto-reach-nexus-fsp-usp-e-fgv-eaesp",
-      "fonte": "Página oficial da FGV EAESP confirmando inscrições abertas até 11 de dezembro de 2026. Achada com Gemini em 26/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-26"
-    },
-    {
       "id": "fapesp-cnpq-capes-chamada-profix-fapesp-cnpq-capes-2026-2027-programa-fica-sp-ciclo-2-2027-02-26",
       "titulo": "Chamada PROFIX FAPESP/CNPq/CAPES 2026/2027 — Programa FICA-SP (Ciclo 2)",
       "organizacao": "FAPESP / CNPq / CAPES",
@@ -1739,21 +1709,6 @@
       "nota": "Aberta a pesquisadores doutores de todas as áreas do conhecimento com produção científica destacada.",
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
       "fonte": "Página oficial do CNPq confirmando inscrições abertas até 07/01/2027. Achada com Gemini em 26/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-26"
-    },
-    {
-      "id": "cnpq-capes-chamada-publica-cnpq-capes-n-30-2026-programa-mai-dai-mestrado-e-doutorado-para-inovacao-2026-12-11",
-      "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 — Programa MAI/DAI (Mestrado e Doutorado para Inovação)",
-      "organizacao": "CNPq / CAPES",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Bolsas de mestrado, doutorado e apoio à pesquisa em parceria",
-      "nota": "Submissão por ICTs em parceria com empresas, órgãos de governo ou entidades do terceiro setor.",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "fonte": "Página oficial do CNPq confirmando inscrições abertas até 11/12/2026. Achada com Gemini em 26/11/2026; confira no anúncio",
       "vistaEm": "2026-11-26"
     },
     {
@@ -1844,21 +1799,6 @@
       "nota": "Atuação na Frente Internacional e integração com International Desks e escritório de Nova York; modelo híbrido, exige inglês avançado e espanhol é diferencial.",
       "link": "https://machadomeyer.gupy.io/jobs/11875048?jobBoardSource=gupy_public_page",
       "fonte": "Anúncio oficial do Machado Meyer Advogados na plataforma Gupy, com inscrições abertas até 31 de dezembro de 2026. Achada com Gemini em 26/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-26"
-    },
-    {
-      "id": "thomson-reuters-reuters-news-reuters-news-internship-program-2027-rio-de-janeiro-2026-12-11",
-      "titulo": "Reuters News Internship Program 2027 - Rio de Janeiro",
-      "organizacao": "Thomson Reuters (Reuters News)",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Estágio remunerado de 12 semanas",
-      "nota": "Estágio híbrido em jornalismo na redação da Reuters no Rio de Janeiro (início em 21/06/2027), com foco em vídeo, política, finanças e cobertura internacional; exige inglês básico.",
-      "link": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Reuters-News-Internship-Program-2027---Rio-de-Janeiro_JREQ204986",
-      "fonte": "Anúncio oficial da Thomson Reuters no portal Workday, com prazo de candidatura até 11 de dezembro de 2026 às 17h00 GMT. Achada com Gemini em 26/11/2026; confira no anúncio",
       "vistaEm": "2026-11-26"
     },
     {
@@ -1967,21 +1907,6 @@
       "vistaEm": "2026-11-27"
     },
     {
-      "id": "banco-do-estado-do-espirito-santo-banestes-analista-economico-financeiro-analista-de-comunicacao-e-outros-cargos-edital-",
-      "titulo": "Analista Econômico-Financeiro, Analista de Comunicação e outros cargos (Edital nº 001/2027)",
-      "organizacao": "Banco do Estado do Espírito Santo (BANESTES)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "Vitória, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Emprego Público (CLT)",
-      "nota": "625 vagas em cadastro de reserva de nível superior, incluindo Analista Econômico-Financeiro e Analista de Comunicação; inscrições pela FCC.",
-      "link": "https://www.banestes.com.br/publicacoes_legais/concurso2027.htm",
-      "fonte": "Portal oficial do BANESTES. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
       "id": "companhia-ambiental-do-estado-de-sao-paulo-cetesb-advogado-analista-administrativo-e-analista-ambiental-edital-n-01-2026",
       "titulo": "Advogado, Analista Administrativo e Analista Ambiental (Edital nº 01/2026)",
       "organizacao": "Companhia Ambiental do Estado de São Paulo (CETESB)",
@@ -2039,21 +1964,6 @@
       "nota": "1 vaga presencial no IRI-USP; exige doutorado há até 7 anos em Ciência Política, RI, Sociologia, Estatística ou áreas afins.",
       "link": "https://oportunidades.fapesp.br/brasil-as-americas-e-o-mundo-opiniao-publica-e-politica-externa/10057/",
       "fonte": "Portal oficial Oportunidades FAPESP. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
-      "id": "cnpq-capes-chamada-publica-cnpq-capes-n-30-2026-programa-mai-dai-2026-12-11",
-      "titulo": "Chamada Pública CNPq/CAPES nº 30/2026 — Programa MAI/DAI",
-      "organizacao": "CNPq / CAPES",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Bolsas CNPq/CAPES (mestrado, doutorado e pós-doutorado empresarial)",
-      "nota": "Submissão institucional por ICTs em parceria com empresas, órgãos públicos ou terceiro setor.",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026",
-      "fonte": "Página oficial do CNPq. Achada com Gemini em 27/11/2026; confira no anúncio",
       "vistaEm": "2026-11-27"
     },
     {
@@ -2357,21 +2267,6 @@
       "vistaEm": "2026-11-27"
     },
     {
-      "id": "gates-foundation-senior-program-officer-global-health-agencies-and-funds-multilateral-development-banks-b021888-2026-11-",
-      "titulo": "Senior Program Officer, Global Health Agencies and Funds, Multilateral Development Banks (B021888)",
-      "organizacao": "Gates Foundation",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Seattle, EUA",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "11-months LTE",
-      "nota": "Atuação com bancos multilaterais de desenvolvimento e fundos globais de saúde.",
-      "link": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Senior-Program-Officer--Global-Health-Agencies-and-Funds--Multilateral-Development-Banks--11-months-LTE--_B021888-1",
-      "fonte": "Portal Workday oficial da Gates Foundation. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
       "id": "thomson-reuters-analista-tributario-exclusiva-para-pessoas-com-deficiencia-jreq205657-2026-11-27",
       "titulo": "Analista Tributário - Exclusiva para pessoas com deficiência (JREQ205657)",
       "organizacao": "Thomson Reuters",
@@ -2534,21 +2429,6 @@
       "nota": "107 vagas de níveis médio e superior; inscrições pela Fundação Carlos Chagas (FCC).",
       "link": "https://www.concursosfcc.com.br/concursoInscricaoAberta.html",
       "fonte": "Portal oficial da Fundação Carlos Chagas (FCC). Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
-      "id": "banestes-banco-do-estado-do-espirito-santo-e-banescor-concurso-publico-banestes-e-banescor-2026-analista-economico-finan",
-      "titulo": "Concurso Público Banestes e Banescor (2026) – Analista Econômico-Financeiro e Analista de Comunicação",
-      "organizacao": "Banestes (Banco do Estado do Espírito Santo) e Banescor",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "Espírito Santo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Efetivo (cadastro de reserva)",
-      "nota": "645 vagas em cadastro de reserva, incluindo Analista Econômico-Financeiro e Analista de Comunicação; inscrições pela FCC.",
-      "link": "https://www.es.gov.br/banestes-e-banescor-lancam-novos-editais-de-concurso-publico-com-645-vagas-para-cadastro-de-reserva",
-      "fonte": "Portal oficial do Governo do Espírito Santo. Achada com Gemini em 28/11/2026; confira no anúncio",
       "vistaEm": "2026-11-28"
     },
     {
@@ -2729,21 +2609,6 @@
       "nota": "Atuação jurídica internacional no Secretariado do Fundo Global.",
       "link": "https://theglobalfund.wd1.myworkdayjobs.com/External/job/Geneva/Legal-Counsel---GL-D---Temporary-until-December-2027_JR4802-1",
       "fonte": "Portal Workday oficial do The Global Fund. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
-      "id": "gates-foundation-senior-program-officer-health-systems-and-financing-9-month-lte-2026-12-11",
-      "titulo": "Senior Program Officer, Health Systems and Financing (9-month LTE)",
-      "organizacao": "Gates Foundation",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Seattle, EUA",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Prazo determinado (9 meses)",
-      "nota": "Programa Exemplars in Global Health (EGH); exige autorização prévia de trabalho nos EUA.",
-      "link": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Senior-Program-Officer--Health-Systems-and-Financing--9-month-LTE--_B021886-1",
-      "fonte": "Portal Workday oficial da Gates Foundation. Achada com Gemini em 28/11/2026; confira no anúncio",
       "vistaEm": "2026-11-28"
     },
     {
@@ -3602,21 +3467,6 @@
       "vistaEm": "2026-11-30"
     },
     {
-      "id": "fapemig-sede-mg-chamada-fapemig-sede-n-018-2026-hubmg-gov-resolucao-de-desafios-publicos-2026-12-11",
-      "titulo": "Chamada FAPEMIG-SEDE nº 018/2026 — HubMG GOV (Resolução de Desafios Públicos)",
-      "organizacao": "FAPEMIG / SEDE-MG",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Minas Gerais, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Fomento a projetos (R$ 20 milhões)",
-      "nota": "Prazo prorrogado para envio da proposta ao órgão demandante até 11/12/2026.",
-      "link": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
-      "fonte": "Portal oficial da FAPEMIG. Achada com Gemini em 30/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-30"
-    },
-    {
       "id": "ambev-senior-buyer-direct-materials-packaging-ambev-bsc-jaguariuna-2027-01-09",
       "titulo": "Senior Buyer - Direct Materials - Packaging - Ambev BSC Jaguariúna",
       "organizacao": "Ambev",
@@ -3809,36 +3659,6 @@
       "nota": "Listada na página oficial de oportunidades da CEPAL.",
       "link": "https://www.cepal.org/es/oportunidades-empleo",
       "fonte": "Oportunidades de Empleo en la CEPAL. Achada com Gemini em 01/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-01"
-    },
-    {
-      "id": "fundo-verde-para-o-clima-gcf-communications-and-policy-intern-office-of-the-executive-director-2026-12-11",
-      "titulo": "Communications and Policy Intern – Office of the Executive Director",
-      "organizacao": "Fundo Verde para o Clima (GCF)",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Songdo, Incheon, Coreia do Sul (aceita brasileiros)",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Estágio remunerado (US$ 1.600/mês, 6 meses)",
-      "nota": "Incentiva candidaturas de países em desenvolvimento com suporte de visto.",
-      "link": "https://jobs.greenclimate.fund/en/sites/CX_1001/job/3379",
-      "fonte": "GCF Careers. Achada com Gemini em 01/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-01"
-    },
-    {
-      "id": "fundo-verde-para-o-clima-gcf-internal-operations-and-transformation-intern-office-of-the-executive-director-2026-12-11",
-      "titulo": "Internal Operations and Transformation Intern – Office of the Executive Director",
-      "organizacao": "Fundo Verde para o Clima (GCF)",
-      "campo": "organismos",
-      "tipo": "estagio",
-      "local": "Songdo, Incheon, Coreia do Sul (aceita brasileiros)",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Estágio remunerado (US$ 1.600/mês, 6 meses)",
-      "nota": "Incentiva candidaturas de países em desenvolvimento com suporte de visto.",
-      "link": "https://jobs.greenclimate.fund/en/sites/CX_1001/job/3380",
-      "fonte": "GCF Careers. Achada com Gemini em 01/12/2026; confira no anúncio",
       "vistaEm": "2026-12-01"
     },
     {
@@ -4352,21 +4172,6 @@
       "vistaEm": "2026-12-01"
     },
     {
-      "id": "plan-international-brasil-assistente-administrativo-e-contrato-pleno-2026-12-11",
-      "titulo": "Assistente Administrativo e Contrato Pleno",
-      "organizacao": "Plan International Brasil",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "São Paulo - SP (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "CLT",
-      "nota": "Apoio na gestão de contratos, convênios, parcerias e auditorias. Salário bruto: R$ 3.433,00.",
-      "link": "https://jobs.plan-international.org/job/S%C3%A3o-Paulo-Assistente-Administrativo-e-Contrato-Pleno/1461932833/",
-      "fonte": "Portal oficial de carreiras (Plan International). Achada com Gemini em 02/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-02"
-    },
-    {
       "id": "avsi-brasil-assistente-de-protecao-de-base-comunitaria-2026-12-02",
       "titulo": "Assistente de Proteção de Base Comunitária",
       "organizacao": "AVSI Brasil",
@@ -4454,21 +4259,6 @@
       "nota": "Curso de formação em governança e defesa para servidores indicados, docentes/discentes e civis da área.",
       "link": "https://www.gov.br/esg/pt-br/cursos/ESG/cged/instrucoes-para-inscricao-no-cged",
       "fonte": "ESG / Gov.br. Achada com Gemini em 02/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-02"
-    },
-    {
-      "id": "ifmg-instituto-federal-de-minas-gerais-campus-bambui-professor-substituto-administracao-gestao-publica-e-gestao-de-negoc",
-      "titulo": "Professor Substituto — Administração, Gestão Pública e Gestão de Negócios (Edital nº 1209/2026)",
-      "organizacao": "IFMG (Instituto Federal de Minas Gerais - Campus Bambuí)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Bambuí, MG",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Temporário (Professor Substituto)",
-      "nota": "Inscrições abertas de 23/11/2026 até 11/12/2026 (18h).",
-      "link": "https://portal.concursos.ifmg.edu.br/edital/ver/183",
-      "fonte": "Portal de Concursos IFMG. Achada com Gemini em 02/12/2026; confira no anúncio",
       "vistaEm": "2026-12-02"
     },
     {
@@ -4892,21 +4682,6 @@
       "vistaEm": "2026-12-03"
     },
     {
-      "id": "bid-invest-idb-invest-business-support-administrative-consultant-2026-12-11",
-      "titulo": "Business Support Administrative Consultant",
-      "organizacao": "BID Invest (IDB Invest)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "International Consultant Full-Time (19 meses, até 48 meses)",
-      "nota": "Sem restrição de cidadania, com assistência para visto.",
-      "link": "https://jobs.iadb.org/job/IDB-Invest-Business-Support-Administrative-Cunsultant/3842-en_US/",
-      "fonte": "Jobs @ IDB. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "fundo-verde-para-o-clima-gcf-manager-of-asset-and-liability-management-2026-12-23",
       "titulo": "Manager of Asset and Liability Management",
       "organizacao": "Fundo Verde para o Clima (GCF)",
@@ -4994,21 +4769,6 @@
       "nota": "Edital nº 001/2026 com 36 vagas efetivas. Banca: Instituto AOCP.",
       "link": "https://www.ifg.edu.br/ultimas-noticias-campus-goiania/48578-concurso-tae-ifg-2026",
       "fonte": "IFG / Instituto AOCP. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "capes-e-cnpq-chamada-publica-cnpq-capes-n-30-2026-programa-mai-dai-2026-12-11",
-      "titulo": "Chamada Pública CNPq/CAPES nº 30/2026 — Programa MAI/DAI",
-      "organizacao": "CAPES e CNPq",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Fomento e bolsas (Mestrado, Doutorado, Pós-Doc Empresarial)",
-      "nota": "Projetos de pós-graduação em parceria com empresas e terceiro setor.",
-      "link": "https://www.gov.br/capes/pt-br/assuntos/noticias/abertas-as-inscricoes-para-o-programa-de-mestrado-e-doutorado-para-inovacao-em-parceria-com-empresas",
-      "fonte": "CAPES / CNPq. Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
     {
@@ -5297,21 +5057,6 @@
       "vistaEm": "2026-12-03"
     },
     {
-      "id": "thomson-reuters-data-analyst-pleno-2026-12-11",
-      "titulo": "Data Analyst Pleno",
-      "organizacao": "Thomson Reuters",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "São Paulo - SP",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Tempo integral (Híbrido)",
-      "nota": "Análise de dados na empresa global controladora da agência Reuters.",
-      "link": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Data-Analyst_JREQ205176",
-      "fonte": "Thomson Reuters (Workday ATS). Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "bloomberg-2027-analytics-sales-sao-paulo-2026-12-03",
       "titulo": "2027 - Analytics & Sales - Sao Paulo",
       "organizacao": "Bloomberg",
@@ -5489,21 +5234,6 @@
       "nota": "7 vagas imediatas + 700 CR. Banca: Instituto ACCESS.",
       "link": "https://access.selecao.net.br/informacoes/172/",
       "fonte": "Instituto ACCESS. Achada com Gemini em 04/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-04"
-    },
-    {
-      "id": "banco-do-estado-do-espirito-santo-banestes-banescor-analista-economico-financeiro-analista-de-comunicacao-e-outros-cargo",
-      "titulo": "Analista Econômico-Financeiro, Analista de Comunicação e outros cargos",
-      "organizacao": "Banco do Estado do Espírito Santo (BANESTES / BANESCOR)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "Espírito Santo (ES) e São Paulo (SP)",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "CLT (Cadastro de Reserva)",
-      "nota": "Inclui 130 CR Analista Econômico-Financeiro e 10 CR Analista de Comunicação. Banca: FCC.",
-      "link": "https://www.banestes.com.br/publicacoes_legais/concurso2026.htm",
-      "fonte": "BANESTES / FCC. Achada com Gemini em 04/12/2026; confira no anúncio",
       "vistaEm": "2026-12-04"
     },
     {
@@ -5687,21 +5417,6 @@
       "vistaEm": "2026-12-05"
     },
     {
-      "id": "pnud-undp-brasil-associado-a-tecnico-a-sistema-penal-1-vaga-home-based-2026-12-11",
-      "titulo": "Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based)",
-      "organizacao": "PNUD (UNDP Brasil)",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Brasília, DF, Brasil (Remoto)",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "NPSA-7 (6 meses)",
-      "nota": "Aberto a candidatos internos e externos (ID 38436).",
-      "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38436",
-      "fonte": "Oracle Cloud UNDP. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
       "id": "fao-brasil-cocoa-value-chain-specialist-2602453-2026-12-16",
       "titulo": "Cocoa Value Chain Specialist (2602453)",
       "organizacao": "FAO Brasil",
@@ -5714,21 +5429,6 @@
       "nota": "Projeto conjunto UNIDO/FAO/ONU Mulheres em Rondônia; exige graduação em Ciências Agrárias/Ambientais, 5 anos de experiência e nacionalidade brasileira ou visto de trabalho.",
       "link": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602453",
       "fonte": "Jobs at FAO. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
-      "id": "unesco-individual-consultant-contract-ecological-connectivity-and-mangres-scs-ees-mab-2026-12-11",
-      "titulo": "Individual Consultant Contract (Ecological Connectivity and MangRes, SCS/EES/MAB)",
-      "organizacao": "UNESCO",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Paris / Remoto (atuação no Pantanal e Mata Atlântica, Brasil)",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "Individual Consultant Contract",
-      "nota": "Consultoria internacional cobrindo reservas da biosfera no Pantanal e Mata Atlântica (Brasil), Zâmbia, Indonésia, Peru e México.",
-      "link": "https://careers.unesco.org/job/Paris-Individual-Consultant-Contract-%28Ecological-Connectivity-and-MangRes%2C-SCSEESMAB%29/1378600457/",
-      "fonte": "UNESCO Careers. Achada com Gemini em 05/12/2026; confira no anúncio",
       "vistaEm": "2026-12-05"
     },
     {
@@ -6197,21 +5897,6 @@
       "vistaEm": "2026-12-06"
     },
     {
-      "id": "itau-social-analista-de-planejamento-da-oferta-educacional-pleno-2026-12-11",
-      "titulo": "Analista de Planejamento da Oferta Educacional Pleno",
-      "organizacao": "Itaú Social",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "CLT",
-      "nota": "Apoio técnico a redes de ensino no planejamento e gestão da oferta educacional, cooperação interfederativa e análise de dados educacionais.",
-      "link": "https://itausocial.gupy.io/jobs/11584084?jobBoardSource=gupy_public_page",
-      "fonte": "Itaú Social (Gupy). Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
       "id": "open-society-foundations-associate-director-latin-america-and-the-caribbean-2026-12-06",
       "titulo": "Associate Director, Latin America and the Caribbean",
       "organizacao": "Open Society Foundations",
@@ -6254,36 +5939,6 @@
       "nota": "Atuação presencial no Rio de Janeiro; aberta a externos.",
       "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/job/38037",
       "fonte": "UNDP Careers (Oracle Cloud). Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "unv-acnur-brasil-protection-associate-technical-support-to-the-mjps-2026-12-11",
-      "titulo": "Protection Associate Technical Support to the MJPS",
-      "organizacao": "UNV / ACNUR Brasil",
-      "campo": "organismos",
-      "tipo": "voluntariado",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "National UN Volunteer (Expert)",
-      "nota": "Apoio ao MJSP na Política Nacional para Migrantes, Refugiados e Apátridas; 6 meses.",
-      "link": "https://app.unv.org/opportunities/1784888021274614",
-      "fonte": "UNV Unified Volunteering Platform. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "unv-acnur-brasil-data-management-associate-2026-12-11",
-      "titulo": "Data Management Associate",
-      "organizacao": "UNV / ACNUR Brasil",
-      "campo": "analise",
-      "tipo": "voluntariado",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "National UN Volunteer (Expert)",
-      "nota": "Gestão de dados do CONARE / SISCONARE e Power BI; 6 meses.",
-      "link": "https://app.unv.org/opportunities/1784888021274616",
-      "fonte": "UNV Unified Volunteering Platform. Achada com Gemini em 06/12/2026; confira no anúncio",
       "vistaEm": "2026-12-06"
     },
     {
@@ -6692,21 +6347,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "visao-mundial-assistente-de-relacionamento-comunitario-e-projetos-2026-12-11",
-      "titulo": "Assistente de Relacionamento Comunitário e Projetos",
-      "organizacao": "Visão Mundial",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Rio Grande do Sul",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Prestador de Serviço (3 meses)",
-      "nota": "Modalidade híbrida no Rio Grande do Sul. Exige superior completo em Comunicação, Ciências Sociais, Serviço Social, Administração, Relações Públicas ou áreas correlatas.",
-      "link": "https://visaomundial.org.br/vagas/assistente-de-relacionamento-comunitario-e-projetos",
-      "fonte": "Visão Mundial. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "wri-brasil-analista-de-projetos-ii-restaura-biomas-project-analyst-ii-2027-01-04",
       "titulo": "Analista de Projetos II - Restaura Biomas (Project Analyst II)",
       "organizacao": "WRI Brasil",
@@ -6779,21 +6419,6 @@
       "nota": "Chamada para manifestação de interesse na unidade DDCC (Chief Scientist); aberta a múltiplas localidades.",
       "link": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602451",
       "fonte": "FAO Jobs. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
-      "id": "unv-acnur-brasil-protection-associate-technical-support-to-the-mjps-2-vagas-unv-acnur-2026-12-11",
-      "titulo": "Protection Associate Technical Support to the MJPS (2 vagas - UNV - ACNUR)",
-      "organizacao": "UNV / ACNUR Brasil",
-      "campo": "organismos",
-      "tipo": "voluntariado",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Voluntário Nacional da ONU - Expert (6 meses)",
-      "nota": "Duas vagas presenciais em Brasília para apoio técnico ao Ministério da Justiça e Segurança Pública em proteção a refugiados.",
-      "link": "https://app.unv.org/opportunities/1784888021274615",
-      "fonte": "UNV Unified Volunteering Platform. Achada com Gemini em 09/12/2026; confira no anúncio",
       "vistaEm": "2026-12-09"
     },
     {
@@ -6992,21 +6617,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "visao-mundial-assistente-de-relacionamento-comunitario-e-projetos-tabatinga-am-2026-12-11",
-      "titulo": "Assistente de Relacionamento Comunitário e Projetos (Tabatinga/AM)",
-      "organizacao": "Visão Mundial",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Tabatinga, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Prestador de Serviço (3 meses)",
-      "nota": "Modelo híbrido em Tabatinga/AM; articulação com parceiros, monitoramento de projetos e advocacy.",
-      "link": "https://visaomundial.org.br/vagas/assistente-de-relacionamento-comunitario-e-projetos-34188",
-      "fonte": "Site oficial da Visão Mundial. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "instituto-ayrton-senna-gerente-de-relacionamento-e-aliancas-2026-12-09",
       "titulo": "Gerente de Relacionamento e Alianças",
       "organizacao": "Instituto Ayrton Senna",
@@ -7019,21 +6629,6 @@
       "nota": "Gestão de parcerias estratégicas e grandes contas; exige inglês fluente.",
       "link": "https://jobs.recrutei.com.br/potencialrh/vacancy/159688-gerente-de-relacionamento-e-aliancas-instituto-ayrton-senna",
       "fonte": "Recrutei oficial (PotencialRH / Instituto Ayrton Senna). Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
-      "id": "servico-jesuita-a-migrantes-e-refugiados-sjmr-brasil-sjmr-brasil-estagio-em-video-e-fotografia-2026-12-11",
-      "titulo": "SJMR Brasil - Estágio em Vídeo e Fotografia",
-      "organizacao": "Serviço Jesuíta a Migrantes e Refugiados (SJMR Brasil)",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Estágio",
-      "nota": "Para estudantes entre o 4º e 7º período de Comunicação Social, Design ou áreas correlatas.",
-      "link": "https://jesuitasbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NTk0NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy oficial Jesuítas Brasil / SJMR. Achada com Gemini em 09/12/2026; confira no anúncio",
       "vistaEm": "2026-12-09"
     },
     {
@@ -7367,21 +6962,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "pnud-undp-brasil-associado-a-tecnico-a-sistema-penal-office-based-2026-12-11",
-      "titulo": "Associado(a) Técnico(a) - Sistema Penal (Office Based)",
-      "organizacao": "PNUD / UNDP Brasil",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "NPSA-7",
-      "nota": "2 vagas presenciais em Brasília; apoio ao Eixo 1 (Sistema Penal).",
-      "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38437",
-      "fonte": "UNDP Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "fao-agricultural-production-systems-specialist-2602427-2026-12-15",
       "titulo": "Agricultural Production Systems Specialist (2602427)",
       "organizacao": "FAO",
@@ -7412,21 +6992,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "unops-advisor-programme-management-5288-2026-12-11",
-      "titulo": "Advisor, Programme Management (5288)",
-      "organizacao": "UNOPS",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Home based",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "ICA - LICA 11 Retainer",
-      "nota": "Apoio ao Global Platform for Action (GPA) em contextos de deslocamento.",
-      "link": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Programme-Management/5288",
-      "fonte": "UNOPS Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "unops-legal-specialist-5119-2026-12-12",
       "titulo": "Legal Specialist (5119)",
       "organizacao": "UNOPS",
@@ -7439,21 +7004,6 @@
       "nota": "Exige habilitação jurídica e 5-7 anos de experiência em resolução de disputas.",
       "link": "https://careers.unops.org/careersmarketplace/JobDetail/Legal-Specialist/5119",
       "fonte": "UNOPS Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
-      "id": "unv-pnud-remote-research-simple-cost-effective-bms-for-public-sector-buildings-2026-12-11",
-      "titulo": "Remote Research: Simple, Cost-Effective BMS for Public Sector Buildings",
-      "organizacao": "UNV / PNUD",
-      "campo": "analise",
-      "tipo": "voluntariado",
-      "local": "Online",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "Online Volunteering (4 semanas, não remunerado)",
-      "nota": "Dedicação de 11-15h/semana.",
-      "link": "https://app.unv.org/opportunities/1784888021274390",
-      "fonte": "UNV (UVP). Achada com Gemini em 09/12/2026; confira no anúncio",
       "vistaEm": "2026-12-09"
     },
     {
@@ -7922,21 +7472,6 @@
       "vistaEm": "2026-12-10"
     },
     {
-      "id": "fundo-verde-para-o-clima-gcf-alternate-secretary-of-the-gcf-appeals-committee-2026-12-11",
-      "titulo": "Alternate Secretary of the GCF Appeals Committee",
-      "organizacao": "Fundo Verde para o Clima (GCF)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Remoto",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "Consultant",
-      "nota": "Vaga remota no portal oficial de consultorias do GCF.",
-      "link": "https://jobs.consultant.greenclimate.fund/go/CURRENT-OPPORTUNITIES/2829801/",
-      "fonte": "GCF Consultant Jobs Portal. Achada com Gemini em 10/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-10"
-    },
-    {
       "id": "embaixada-do-japao-no-brasil-programa-jet-2027-cir-coordenador-de-relacoes-internacionais-3-vagas-2026-12-18",
       "titulo": "Programa JET 2027 - CIR (Coordenador de Relações Internacionais) (3 vagas)",
       "organizacao": "Embaixada do Japão no Brasil",
@@ -8327,21 +7862,6 @@
       "vistaEm": "2026-12-10"
     },
     {
-      "id": "oit-international-labour-office-external-collaborator-video-production-and-editing-for-the-global-accelerator-2026-12-11",
-      "titulo": "External Collaborator - Video production and editing for the Global Accelerator",
-      "organizacao": "OIT (International Labour Office)",
-      "campo": "comunicacao",
-      "tipo": "consultoria",
-      "local": "Remoto (elegível no Brasil)",
-      "remoto": true,
-      "prazo": "2026-12-11",
-      "contrato": "External Collaborator (EXCOLL)",
-      "nota": "Produção e edição de 12 vídeos sobre emprego, proteção social e transição justa.",
-      "link": "https://www.ungm.org/Public/Notice/324630",
-      "fonte": "UNGM (OIT). Achada com Gemini em 10/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-10"
-    },
-    {
       "id": "pnud-undp-analista-de-projetos-em-infraestrutura-e-financas-sustentaveis-2026-12-23",
       "titulo": "Analista de Projetos em Infraestrutura e Finanças Sustentáveis",
       "organizacao": "PNUD (UNDP)",
@@ -8354,21 +7874,6 @@
       "nota": "Requer mestrado + 2 anos de experiência (ou bacharelado + 4 anos) e experiência em MEAL.",
       "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38483",
       "fonte": "UNDP Careers. Achada com Gemini em 11/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-11"
-    },
-    {
-      "id": "unesco-consultoria-especializada-em-adm-de-negocios-inovacao-empreendedorismo-sustentavel-2026-12-11",
-      "titulo": "Consultoria especializada em ADM de negócios/inovação/empreendedorismo sustentável",
-      "organizacao": "UNESCO",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Consultoria",
-      "nota": "Prazo encerra hoje (11/12/2026).",
-      "link": "https://brasil.un.org/pt-br/jobs",
-      "fonte": "Nações Unidas no Brasil. Achada com Gemini em 11/12/2026; confira no anúncio",
       "vistaEm": "2026-12-11"
     },
     {
@@ -8578,21 +8083,6 @@
       "contrato": "Bolsa FAPESP PD (R$ 12.570,00/mês)",
       "nota": "Governança colaborativa e policy design para justiça climática.",
       "link": "https://oportunidades.fapesp.br/co-planejamento-para-justica-climatica-no-municipio-de-sao-vicente-desenvolvimento-de-ferramentas-para-tomada-de-decisao-baseada-no-territorio-com-evidencias-cientificas-e-comunitarias-/10088/",
-      "fonte": "FAPESP Oportunidades. Achada com Gemini em 11/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-11"
-    },
-    {
-      "id": "fsp-usp-e-fgv-eaesp-fapesp-bolsa-de-pos-doutorado-em-ciencia-cidada-e-inovacao-em-politicas-reach-nexus-2026-12-11",
-      "titulo": "Bolsa de Pós-Doutorado em Ciência Cidadã e Inovação em Políticas (REACH-Nexus)",
-      "organizacao": "FSP-USP e FGV EAESP / FAPESP",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "São Paulo, SP",
-      "remoto": false,
-      "prazo": "2026-12-11",
-      "contrato": "Bolsa FAPESP PD (R$ 12.570,00/mês)",
-      "nota": "Prazo encerra hoje (11/12/2026); extremos climáticos e planejamento urbano.",
-      "link": "https://oportunidades.fapesp.br/nexos-urbanos-de-clima-e-saude-ampliando-a-resiliencia-e-a-equidade-na-saude-atraves-da-ciencia-cidada-da-modelacao-de-sistemas-dinamicos-e-da-inovacao-em-politicas-reach-nexus/10022/",
       "fonte": "FAPESP Oportunidades. Achada com Gemini em 11/12/2026; confira no anúncio",
       "vistaEm": "2026-12-11"
     },

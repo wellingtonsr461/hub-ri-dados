@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-24",
+  "conferidoEm": "2026-12-26",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -107,21 +107,6 @@
       "link": "https://www.ie.ufrj.br/images/IE/PEPI/2026/SELE%C3%87%C3%83O/Edital%20849-2026.pdf",
       "fonte": "Edital 849/2026 do PEPI-UFRJ (doutorado); datas de inscrição lidas no anexo 1, em 29/10/2026",
       "area": "economia"
-    },
-    {
-      "id": "unirio-cienciapolitica-2027",
-      "programa": "Ciência Política (com linha de Relações Internacionais)",
-      "instituicao": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
-      "esfera": "federal",
-      "niveis": [
-        "mestrado"
-      ],
-      "ingresso": null,
-      "inscricoesDe": null,
-      "inscricoesAte": "2026-08-27",
-      "link": "https://www.unirio.br/news/inscricoes-abertas-para-o-curso-de-mestrado-em-ciencia-politica",
-      "fonte": "Notícia da UNIRIO sobre as inscrições do mestrado em Ciência Política, até 27 de agosto",
-      "area": "ciencia-politica"
     },
     {
       "id": "ufmg-cienciapolitica-2027",
@@ -1057,6 +1042,21 @@
       "inscricoesAte": "2027-12-31",
       "link": "https://sig.ufabc.edu.br/sigaa/public/programa/processo_seletivo.jsf?lc=pt_BR&id=217",
       "fonte": "Portal de Programas de Pós-Graduação da UFABC (SIGAA). Achado com Gemini em 24/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-de-rondonopolis-ufr-programa-de-pos-graduacao-em-geografia-ppgeo-vagas-remanescentes-edital-propgp-",
+      "programa": "Programa de Pós-Graduação em Geografia (PPGEO) — Vagas Remanescentes (Edital PROPGP/REITORIA/UFR nº 122/2026)",
+      "area": "geografia",
+      "instituicao": "Universidade Federal de Rondonópolis (UFR)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "1º semestre de 2027",
+      "inscricoesDe": "2026-12-26",
+      "inscricoesAte": "2027-01-14",
+      "link": "https://ufr.edu.br/ppgeo/wp-content/uploads/2026/12/SEI_0826324_EDITAL_122.pdf",
+      "fonte": "Edital oficial PROPGP/REITORIA/UFR nº 122/2026 publicado no site do PPGEO/UFR (15 vagas remanescentes; sem taxa de inscrição; inscrições via SEI). Achado com Gemini em 26/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
