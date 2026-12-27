@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-26",
+  "conferidoEm": "2026-12-27",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -6992,21 +6992,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "unops-legal-specialist-5119-2026-12-12",
-      "titulo": "Legal Specialist (5119)",
-      "organizacao": "UNOPS",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Home based",
-      "remoto": true,
-      "prazo": "2026-12-12",
-      "contrato": "ICA - IICA Retainer (1 ano)",
-      "nota": "Exige habilitação jurídica e 5-7 anos de experiência em resolução de disputas.",
-      "link": "https://careers.unops.org/careersmarketplace/JobDetail/Legal-Specialist/5119",
-      "fonte": "UNOPS Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "unv-outreach-support-for-volunteer-mobilization-profile-creation-2026-12-22",
       "titulo": "Outreach Support for Volunteer Mobilization & Profile Creation",
       "organizacao": "UNV",
@@ -8894,21 +8879,6 @@
       "nota": "Híbrido; emissão e conferência documental de importação.",
       "link": "https://randoncorp.gupy.io/jobs/12965212?jobBoardSource=gupy_public_page",
       "fonte": "Gupy (Randoncorp). Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
-      "id": "dcbm-data-center-brasil-analista-de-compras-e-comercio-exterior-2026-12-12",
-      "titulo": "Analista de Compras e Comércio Exterior",
-      "organizacao": "DCBM Data Center Brasil",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Itatiba, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-12",
-      "contrato": "CLT / Efetivo",
-      "nota": "Inscrições encerram hoje (12/12/2026); follow-up aduaneiro e filial no Chile.",
-      "link": "https://dcbmdatacenter.gupy.io/jobs/12715457?jobBoardSource=gupy_public_page",
-      "fonte": "Gupy (DCBM Data Center). Achada com Gemini em 12/12/2026; confira no anúncio",
       "vistaEm": "2026-12-12"
     },
     {
@@ -11565,6 +11535,36 @@
       "link": "https://belgo.gupy.io/job/eyJqb2JJZCI6MTMwMzY0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Gupy (Belgo Arames). Achada com Gemini em 24/12/2026; confira no anúncio",
       "vistaEm": "2026-12-24"
+    },
+    {
+      "id": "pnud-pnud-associado-a-de-videomaker-brasilia-df-2027-01-05",
+      "titulo": "PNUD: Associado(a) de Videomaker – Brasília (DF)",
+      "organizacao": "PNUD",
+      "campo": "comunicacao",
+      "tipo": "efetivo",
+      "local": "Brasília, DF",
+      "remoto": false,
+      "prazo": "2027-01-05",
+      "contrato": null,
+      "nota": "Publicada em 2026-12-23 no portal oficial da ONU Brasil.",
+      "link": "https://brasil.un.org/pt-br/jobs",
+      "fonte": "brasil.un.org. Achada com Gemini em 27/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-27"
+    },
+    {
+      "id": "fundacao-gates-gates-foundation-senior-program-officer-global-health-agencies-and-funds-multilateral-development-banks-2",
+      "titulo": "Senior Program Officer, Global Health Agencies and Funds, Multilateral Development Banks",
+      "organizacao": "Fundação Gates (Gates Foundation)",
+      "campo": "organismos",
+      "tipo": "efetivo",
+      "local": "Seattle, WA, EUA",
+      "remoto": false,
+      "prazo": null,
+      "contrato": "Prazo determinado (11 meses)",
+      "nota": "Interface com OMS, Global Fund, UNITAID, UNICEF e Bancos Multilaterais.",
+      "link": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Senior-Program-Officer--Global-Health-Agencies-and-Funds--Multilateral-Development-Banks--11-months-LTE--_B021888-1",
+      "fonte": "Workday (Gates Foundation). Achada com Gemini em 27/12/2026; confira no anúncio",
+      "vistaEm": "2026-12-27"
     }
   ]
 }
