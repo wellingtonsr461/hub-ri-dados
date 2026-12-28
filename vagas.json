@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-27",
+  "conferidoEm": "2026-12-28",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -15,51 +15,6 @@
       "link": "https://tozzinifreire.gupy.io/jobs/12778650?jobBoardSource=gupy_public_page",
       "fonte": "Página oficial de carreiras do TozziniFreire Advogados no Gupy (tozzinifreire.gupy.io). Achada com Gemini em 01/11/2026; confira no anúncio",
       "vistaEm": "2026-11-01"
-    },
-    {
-      "id": "grupo-veralana-assistente-de-exportacao-2026-11-13",
-      "titulo": "Assistente de Exportação",
-      "organizacao": "Grupo Veralana",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Campinas, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT",
-      "nota": "Atuação em rotinas administrativas de exportação próxima ao Aeroporto de Viracopos para estudantes de Relações Internacionais ou Comércio Exterior.",
-      "link": "https://grupo-veralana.gupy.io/job/eyJqb2JJZCI6MTI4NTcyMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras do Grupo Veralana no Gupy (grupo-veralana.gupy.io). Achada com Gemini em 13/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-13"
-    },
-    {
-      "id": "vli-logistica-326836-especialista-inteligencia-comercial-mercado-de-graos-2026-11-13",
-      "titulo": "326836 - ESPECIALISTA INTELIGENCIA COMERCIAL - MERCADO DE GRÃOS",
-      "organizacao": "VLI Logística",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT",
-      "nota": "Análise de cenários econômicos, geopolíticos e corredores de exportação do agronegócio para logística ferroviária e portuária.",
-      "link": "https://vli-vagas-externas.gupy.io/job/eyJqb2JJZCI6MTI4MjYxNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da VLI Logística no Gupy (vli-vagas-externas.gupy.io). Achada com Gemini em 13/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-13"
-    },
-    {
-      "id": "craft-analista-pleno-exportacao-fcl-eua-2026-11-13",
-      "titulo": "ANALISTA PLENO EXPORTAÇÃO FCL - EUA",
-      "organizacao": "Craft",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT",
-      "nota": "Coordenação de embarque marítimo FCL (Full Container Load) para rotas de exportação aos Estados Unidos.",
-      "link": "https://craft.gupy.io/job/eyJqb2JJZCI6MTI3MDczMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da Craft no Gupy (craft.gupy.io). Achada com Gemini em 13/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-13"
     },
     {
       "id": "granado-hr-business-partner-2026-11-14",
@@ -1934,21 +1889,6 @@
       "nota": "1 vaga efetiva (Opção 04); exige doutorado; inscrições de 30/11/2026 a 28/01/2027.",
       "link": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
       "fonte": "Portal oficial de concursos da UFABC. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
-      "id": "universidade-estadual-da-regiao-tocantina-do-maranhao-uemasul-professor-substituto-direito-publico-e-direito-privado-edi",
-      "titulo": "Professor Substituto — Direito Público e Direito Privado — Edital nº 131/2026",
-      "organizacao": "Universidade Estadual da Região Tocantina do Maranhão (UEMASUL)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Açailândia, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Temporário (até 12 meses) / 20h semanais (R$ 2.918,60 a R$ 4.216,81)",
-      "nota": "Cadastro de reserva (3 CR Direito Público e 3 CR Direito Privado); edital cita 13/12/2026 no Quadro 1 e 30/11/2026 no item 3.2.1.c.",
-      "link": "https://www.uemasul.edu.br/wp-content/uploads/publicacoes/publicados/3051_11008_2.pdf",
-      "fonte": "Edital oficial da UEMASUL. Achada com Gemini em 27/11/2026; confira no anúncio",
       "vistaEm": "2026-11-27"
     },
     {
@@ -4667,21 +4607,6 @@
       "vistaEm": "2026-12-03"
     },
     {
-      "id": "onu-unoosa-intern-public-information-2026-12-13",
-      "titulo": "Intern - Public Information",
-      "organizacao": "ONU (UNOOSA)",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Viena, Áustria / Bonn, Alemanha (Presencial ou Remoto)",
-      "remoto": true,
-      "prazo": "2026-12-13",
-      "contrato": "Internship (I-1)",
-      "nota": "Estágio em Comunicação Pública no Escritório das Nações Unidas para Assuntos do Espaço Exterior, com opção remota.",
-      "link": "https://careers.un.org/jobSearchDescription/289377",
-      "fonte": "UN Careers. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "fundo-verde-para-o-clima-gcf-manager-of-asset-and-liability-management-2026-12-23",
       "titulo": "Manager of Asset and Liability Management",
       "organizacao": "Fundo Verde para o Clima (GCF)",
@@ -4769,21 +4694,6 @@
       "nota": "Edital nº 001/2026 com 36 vagas efetivas. Banca: Instituto AOCP.",
       "link": "https://www.ifg.edu.br/ultimas-noticias-campus-goiania/48578-concurso-tae-ifg-2026",
       "fonte": "IFG / Instituto AOCP. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "fgv-direito-sp-estagio-no-nucleo-de-direito-global-e-desenvolvimento-ndgd-2026-12-13",
-      "titulo": "Estágio no Núcleo de Direito Global e Desenvolvimento (NDGD)",
-      "organizacao": "FGV Direito SP",
-      "campo": "academia",
-      "tipo": "estagio",
-      "local": "São Paulo, SP",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Estágio 30h/semana (Bolsa R$ 840,00 + VT + VR)",
-      "nota": "Para estudantes de Direito, Ciências Sociais ou Relações Internacionais; pesquisas sobre regulação econômica internacional e Brasil-China.",
-      "link": "https://direitosp.fgv.br/noticias/fgv-direito-sp-abre-processo-seletivo-para-estagio-no-nucleo-direito-global-desenvolvimento-ndgd",
-      "fonte": "FGV Direito SP. Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
     {
@@ -6902,21 +6812,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "the-global-fund-specialist-public-health-and-m-e-gl-d-jr4810-2026-12-13",
-      "titulo": "Specialist, Public Health and M&E - GL D (JR4810)",
-      "organizacao": "The Global Fund",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Genebra, Suíça",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Temporário (até dez/2027)",
-      "nota": "Monitoramento e avaliação em saúde global; francês e/ou espanhol desejáveis.",
-      "link": "https://theglobalfund.wd1.myworkdayjobs.com/en-US/External/job/Specialist--Public-Health-and-M-E---GL-D---Temporary-until-December-2027---French-and-or-Spanish-Desirable_JR4810-1",
-      "fonte": "Workday oficial The Global Fund. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "motriz-business-partner-de-fp-a-pleno-senior-afirmativa-para-pessoas-negras-2027-02-02",
       "titulo": "Business Partner de FP&A - Pleno/Sênior (Afirmativa para Pessoas Negras)",
       "organizacao": "Motriz",
@@ -7307,21 +7202,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "gavi-the-vaccine-alliance-senior-executive-support-oceo-2026-12-13",
-      "titulo": "Senior Executive Support, OCEO",
-      "organizacao": "Gavi, the Vaccine Alliance",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Genebra, Suíça",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Fixed-term (5 anos)",
-      "nota": "Suporte executivo ao Gabinete do CEO; exige inglês fluente.",
-      "link": "https://www.gavi.org/about-us/work-us/vacancies",
-      "fonte": "Gavi Work With Us. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "the-global-fund-manager-pre-financing-facility-ngfp-finance-administration-jr4796-2027-01-10",
       "titulo": "Manager, Pre-Financing Facility, NGFP, Finance & Administration (JR4796)",
       "organizacao": "The Global Fund",
@@ -7469,21 +7349,6 @@
       "nota": "Aberto a brasileiros com formação universitária e japonês (JLPT N2 a N1).",
       "link": "https://www.br.emb-japan.go.jp/itpr_pt/jetprogramme.html",
       "fonte": "Embaixada do Japão no Brasil. Achada com Gemini em 10/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-10"
-    },
-    {
-      "id": "conselho-administrativo-de-defesa-economica-cade-estagio-em-economia-estatistica-e-ciencia-de-dados-cgaa9-sg-projeto-cer",
-      "titulo": "Estágio em Economia, Estatística e Ciência de Dados (CGAA9/SG - Projeto Cérebro)",
-      "organizacao": "Conselho Administrativo de Defesa Econômica (CADE)",
-      "campo": "analise",
-      "tipo": "estagio",
-      "local": "Brasília/DF",
-      "remoto": true,
-      "prazo": "2026-12-13",
-      "contrato": "Estágio (bolsa de R$ 1.055,89 ou R$ 1.508,42)",
-      "nota": "Edital nº 905/2026. Permite teletrabalho integral no Brasil.",
-      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-vaga-de-estagio-para-estudantes-de-economia-estatistica-e-ciencia-de-dados",
-      "fonte": "Portal Gov.br - CADE. Achada com Gemini em 10/12/2026; confira no anúncio",
       "vistaEm": "2026-12-10"
     },
     {
@@ -8039,21 +7904,6 @@
       "nota": "Economia, Pensamento Econômico e Análise de Conjuntura.",
       "link": "https://uscs.edu.br/concurso-publico-uscs-2026-2027",
       "fonte": "USCS. Achada com Gemini em 11/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-11"
-    },
-    {
-      "id": "universidade-estadual-de-roraima-uerr-processo-seletivo-simplificado-professores-temporarios-administracao-e-direito-edi",
-      "titulo": "Processo Seletivo Simplificado Professores Temporários (Administração e Direito - Edital 68/2026)",
-      "organizacao": "Universidade Estadual de Roraima (UERR)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Roraima (RR)",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Temporário horista",
-      "nota": "Cadastro de reserva para Administração e Direito.",
-      "link": "https://uerr.edu.br/seletivo-para-contratacao-de-professores-temporarios/",
-      "fonte": "UERR. Achada com Gemini em 11/12/2026; confira no anúncio",
       "vistaEm": "2026-12-11"
     },
     {
@@ -8687,21 +8537,6 @@
       "vistaEm": "2026-12-12"
     },
     {
-      "id": "fiocruz-fiotec-bio-manguinhos-analista-de-gestao-foco-em-seguranca-do-trabalho-bio-001-fio-25-2026-12-13",
-      "titulo": "Analista de Gestão — Foco em Segurança do Trabalho (BIO-001-FIO-25)",
-      "organizacao": "Fiocruz / Fiotec (Bio-Manguinhos)",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "CLT / Projeto",
-      "nota": "Inscrições até 13/12/2026 pelo portal da Fiotec.",
-      "link": "https://www.fiotec.fiocruz.br/pt/vagas-projetos/processos-seletivos-simplificados/em-aberto/analista-de-gestao-foco-em-seguranca-do-trabalho-bio-001-fio-25-1-vaga",
-      "fonte": "Fiotec / Fiocruz. Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
       "id": "embrapa-territorial-programa-de-estagios-da-embrapa-territorial-nivel-medio-graduacao-e-pos-graduacao-2026-12-12",
       "titulo": "Programa de Estágios da Embrapa Territorial (Nível Médio, Graduação e Pós-Graduação)",
       "organizacao": "Embrapa Territorial",
@@ -8713,21 +8548,6 @@
       "contrato": "Estágio (20h ou 30h/semana)",
       "nota": "Cadastro contínuo; bolsa de até R$ 1.665,22 + auxílio-transporte.",
       "link": "https://www.embrapa.br/web/territorial/estagios-e-bolsas",
-      "fonte": "Portal Embrapa. Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
-      "id": "embrapa-instrumentacao-processo-seletivo-de-bolsa-embrapa-cnpq-n-006-2026-modalidade-dti-c-2026-12-13",
-      "titulo": "Processo Seletivo de Bolsa Embrapa/CNPq Nº 006/2026 (Modalidade DTI-C)",
-      "organizacao": "Embrapa Instrumentação",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "São Carlos, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Bolsa CNPq (20h/semana)",
-      "nota": "Inscrições por e-mail até 13/12/2026.",
-      "link": "https://www.embrapa.br/documents/d/instrumentacao/chamada_006_marcos_david_sensor_colorimetrico",
       "fonte": "Portal Embrapa. Achada com Gemini em 12/12/2026; confira no anúncio",
       "vistaEm": "2026-12-12"
     },
@@ -9182,36 +9002,6 @@
       "vistaEm": "2026-12-12"
     },
     {
-      "id": "avsi-brasil-articulador-a-social-junior-sao-goncalo-rj-2026-12-13",
-      "titulo": "Articulador(a) Social Júnior - São Gonçalo/RJ",
-      "organizacao": "AVSI Brasil",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "São Gonçalo, RJ, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "CLT",
-      "nota": "Atuação presencial em projetos sociais ligados à cooperação internacional e setor público.",
-      "link": "https://avsibrasil.vagas.solides.com.br/vaga/962779",
-      "fonte": "Sólides / AVSI Brasil. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "avsi-brasil-estagiario-a-de-monitoramento-de-dados-boa-vista-rr-2026-12-13",
-      "titulo": "Estagiário(a) de Monitoramento de Dados - Boa Vista/RR",
-      "organizacao": "AVSI Brasil",
-      "campo": "analise",
-      "tipo": "estagio",
-      "local": "Boa Vista, RR, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Estágio",
-      "nota": "Vaga presencial em Boa Vista (RR) na resposta humanitária e projetos da AVSI Brasil.",
-      "link": "https://avsibrasil.vagas.solides.com.br/vaga/963374",
-      "fonte": "Sólides / AVSI Brasil. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
       "id": "avsi-brasil-coletor-a-recife-pe-2026-12-14",
       "titulo": "Coletor(a) - Recife/PE",
       "organizacao": "AVSI Brasil",
@@ -9242,21 +9032,6 @@
       "vistaEm": "2026-12-13"
     },
     {
-      "id": "wri-brasil-consultoria-para-realizacao-do-3-dialogo-nacional-sobre-estrategia-climatica-de-longo-prazo-no-brasil-2026-12",
-      "titulo": "Consultoria para realização do 3º Diálogo Nacional sobre Estratégia Climática de Longo Prazo no Brasil",
-      "organizacao": "WRI Brasil",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasília, DF, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Consultoria (TdR)",
-      "nota": "Propostas até 23h59 de 13/12/2026 para organização e documentação do evento.",
-      "link": "https://www.wribrasil.org.br/sites/default/files/2026-12/termo-de-referencia-para-realizacao-do-dn3-extensaoss.pdf",
-      "fonte": "WRI Brasil. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
       "id": "wri-brasil-consultoria-para-oficina-de-indicadores-projeto-restaura-biomas-2026-12-17",
       "titulo": "Consultoria para Oficina de Indicadores (Projeto Restaura Biomas)",
       "organizacao": "WRI Brasil",
@@ -9269,21 +9044,6 @@
       "nota": "Planejamento, facilitação e sistematização de oficina de indicadores.",
       "link": "https://www.wribrasil.org.br/sites/default/files/2026-12/flwtdr-2026-restaura-biomas-componente-4-1.pdf",
       "fonte": "WRI Brasil. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "human-rights-watch-hrw-senior-researcher-human-rights-and-artificial-intelligence-2026-12-13",
-      "titulo": "Senior Researcher, Human Rights and Artificial Intelligence",
-      "organizacao": "Human Rights Watch (HRW)",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Efetivo (Tempo Integral)",
-      "nota": "Divisão de Tecnologia, Direitos e Investigações; aceita candidaturas de todas as nacionalidades.",
-      "link": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8959190002",
-      "fonte": "Greenhouse / Human Rights Watch. Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
@@ -9314,21 +9074,6 @@
       "nota": "Atuação consultiva e preventiva em direitos autorais, propriedade intelectual e contratos do terceiro setor.",
       "link": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Gupy / Fundação Itaú. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "ifrc-consultant-gtfcc-cholera-country-support-platform-csp-senior-research-advisor-2026-12-13",
-      "titulo": "Consultant, GTFCC Cholera Country Support Platform (CSP) Senior Research Advisor",
-      "organizacao": "IFRC",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Global",
-      "remoto": true,
-      "prazo": "2026-12-13",
-      "contrato": "Consultoria",
-      "nota": "Consultoria global remota em plataforma de apoio a países para controle de cólera.",
-      "link": "https://careers.ifrc.org/lumesse_jobsearch.html?searchCriteria%5B0%5D%5Bkey%5D=keywords&searchCriteria%5B0%5D%5Bvalues%5D%5B0%5D=senior&searchCriteria%5B1%5D%5Bkey%5D=Resultsperpage&searchCriteria%5B1%5D%5Bvalues%5D%5B0%5D=50",
-      "fonte": "IFRC Careers. Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
@@ -10109,21 +9854,6 @@
       "nota": "Exige inglês avançado e formatura entre dez/2027 e dez/2028.",
       "link": "https://www.raizen.com/programas-de-talentos/estagio-acelerar",
       "fonte": "Raízen Carreiras. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "natura-instituto-natura-coordenacao-de-relacoes-governamentais-e-parcerias-institucionais-instituto-natura-2026-12-13",
-      "titulo": "Coordenação de Relações Governamentais e Parcerias Institucionais | Instituto Natura",
-      "organizacao": "Natura (Instituto Natura)",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-13",
-      "contrato": "Efetivo",
-      "nota": "Articulação política com governos, Legislativo e terceiro setor; prazo encerra hoje (13/12/2026).",
-      "link": "https://natura.wd501.myworkdayjobs.com/en-US/naturacarreiras/job/Instituto-Natura---So-Paulo-Natura-Brazil/Coordenao-de-Relaes-Governamentais-e-Parcerias-Institucionais_JR39180",
-      "fonte": "Workday (Natura). Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
