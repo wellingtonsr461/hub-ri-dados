@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-28",
+  "conferidoEm": "2026-12-29",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -17,21 +17,6 @@
       "vistaEm": "2026-11-01"
     },
     {
-      "id": "granado-hr-business-partner-2026-11-14",
-      "titulo": "HR Business Partner",
-      "organizacao": "Granado",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT",
-      "nota": "Atuação em projeto de expansão das operações internacionais, exigindo formação em Relações Internacionais ou Administração e inglês fluente.",
-      "link": "https://granado.gupy.io/job/eyJqb2JJZCI6MTI4NzM5NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da Granado no Gupy (granado.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-14"
-    },
-    {
       "id": "imdepa-gerente-de-comercio-exterior-2026-11-14",
       "titulo": "Gerente de Comércio Exterior",
       "organizacao": "IMDEPA",
@@ -44,51 +29,6 @@
       "nota": "Gestão de comércio exterior, legislação aduaneira brasileira e fluxo de embarques internacionais para graduados em Comércio Exterior ou RI.",
       "link": "https://imdepa.gupy.io/job/eyJqb2JJZCI6MTI4OTIzMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Página oficial de carreiras da IMDEPA no Gupy (imdepa.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-14"
-    },
-    {
-      "id": "dms-logistics-dms-log-ocean-operations-intern-2026-11-14",
-      "titulo": "DMS LOG | Ocean Operations Intern",
-      "organizacao": "DMS Logistics",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": "Rio de Janeiro, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio (modelo híbrido)",
-      "nota": "Estágio em freight forwarding e operações marítimas internacionais para estudantes de RI, Comércio Exterior ou Defesa e Estratégia Internacional.",
-      "link": "https://dmslog.gupy.io/job/eyJqb2JJZCI6MTI4ODE1NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da DMS Logistics no Gupy (dmslog.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-14"
-    },
-    {
-      "id": "elgin-estagiario-compras-2026-11-14",
-      "titulo": "Estagiário - Compras",
-      "organizacao": "Elgin",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": null,
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio",
-      "nota": "Estágio na área de compras para estudantes de Comércio Exterior, Relações Internacionais, Logística ou Administração.",
-      "link": "https://sejaelgin.gupy.io/job/eyJqb2JJZCI6MTI4NzQ0MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da Elgin no Gupy (sejaelgin.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-14"
-    },
-    {
-      "id": "msc-mediterranean-shipping-company-estagio-em-administracao-comercio-exterior-gestao-portuaria-e-logistica-msc-santos-20",
-      "titulo": "Estágio em ADMINISTRAÇÃO, COMÉRCIO EXTERIOR, GESTÃO PORTUÁRIA E LOGÍSTICA - MSC SANTOS",
-      "organizacao": "MSC (Mediterranean Shipping Company)",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": "Santos, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio (6 horas/dia)",
-      "nota": "Estágio em operações marítimas e portuárias no escritório da MSC em Santos.",
-      "link": "https://viadeacesso.gupy.io/job/eyJqb2JJZCI6MTI4OTE2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página de vagas da MSC Santos / Instituto Via de Acesso no Gupy (viadeacesso.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
       "vistaEm": "2026-11-14"
     },
     {
@@ -1202,21 +1142,6 @@
       "vistaEm": "2026-11-25"
     },
     {
-      "id": "instituto-do-meio-ambiente-de-santa-catarina-ima-sc-economista-e-analista-administrativo-edital-n-001-2026-2026-12-14",
-      "titulo": "Economista e Analista Administrativo (Edital nº 001/2026)",
-      "organizacao": "Instituto do Meio Ambiente de Santa Catarina (IMA-SC)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "Florianópolis, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Estatutário",
-      "nota": "Organizado pela FURB; 1 vaga + CR para Economista e 1 vaga + CR para Analista Administrativo em Florianópolis/São José; salário de R$ 12.300,00 (40h).",
-      "link": "https://concursos.furb.br/concurso/584-instituto-do-meio-ambiente-de-santa-catarina-concurso",
-      "fonte": "Portal oficial da banca FURB confirma inscrições abertas de 13/11/2026 a 14/12/2026 para o concurso do IMA-SC. Achada com Gemini em 25/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-25"
-    },
-    {
       "id": "secretaria-de-administracao-penitenciaria-e-ressocializacao-de-pernambuco-seap-pe-policial-penal-do-estado-seap-pe-2026-",
       "titulo": "Policial Penal do Estado (SEAP-PE 2026)",
       "organizacao": "Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (SEAP-PE)",
@@ -1499,21 +1424,6 @@
       "nota": "Atuação com gestão de filantropia e mobilização de capital para impacto socioambiental positivo.",
       "link": "https://sitawi.abler.com.br/",
       "fonte": "Portal oficial de vagas da Sitawi na plataforma Abler. Achada com Gemini em 25/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-25"
-    },
-    {
-      "id": "ministerio-da-saude-analista-de-dados-e-controle-de-qualidade-edital-n-1-2026-processo-seletivo-simplificado-2026-12-14",
-      "titulo": "Analista de Dados e Controle de Qualidade (Edital nº 1/2026 - Processo Seletivo Simplificado)",
-      "organizacao": "Ministério da Saúde",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Brasília, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Contrato temporário (Lei nº 8.745/1993)",
-      "nota": "Processo seletivo simplificado com 300 vagas para atuação nas secretarias finalísticas, SMSA e FNS (lotação em Brasília/DF, Belém/PA, Belo Horizonte/MG, Curitiba/PR, Goiânia/GO, Recife/PE e São Paulo/SP).",
-      "link": "https://www.gov.br/saude/pt-br/acesso-a-informacao/concursos-e-selecoes/processo-seletivo-simplificado/2026/edital-no-1-2026-ministerio-da-saude-ms",
-      "fonte": "Portal oficial do Ministério da Saúde no Gov.br. Achada com Gemini em 25/11/2026; confira no anúncio",
       "vistaEm": "2026-11-25"
     },
     {
@@ -1862,21 +1772,6 @@
       "vistaEm": "2026-11-27"
     },
     {
-      "id": "companhia-ambiental-do-estado-de-sao-paulo-cetesb-advogado-analista-administrativo-e-analista-ambiental-edital-n-01-2026",
-      "titulo": "Advogado, Analista Administrativo e Analista Ambiental (Edital nº 01/2026)",
-      "organizacao": "Companhia Ambiental do Estado de São Paulo (CETESB)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Emprego Público (CLT)",
-      "nota": "107 vagas nos Editais 01/2026 e 02/2026; remuneração inicial de R$ 8.971,98 (superior); inscrições pela FCC.",
-      "link": "https://www.cetesb.sp.gov.br/cetesb/transparencia/concurso_e_selecoes",
-      "fonte": "Portal oficial da CETESB. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
       "id": "universidade-federal-do-abc-ufabc-professor-assistente-efetivo-economia-subarea-macroeconomia-edital-n-53-2026-2027-01-2",
       "titulo": "Professor Assistente Efetivo — Economia (Subárea: Macroeconomia) — Edital nº 53/2026",
       "organizacao": "Universidade Federal do ABC (UFABC)",
@@ -2192,21 +2087,6 @@
       "vistaEm": "2026-11-27"
     },
     {
-      "id": "gates-foundation-director-global-program-advocacy-and-communications-health-b021849-2026-12-14",
-      "titulo": "Director, Global Program Advocacy and Communications, Health (B021849)",
-      "organizacao": "Gates Foundation",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Seattle ou Washington, D.C., EUA / Londres, Reino Unido",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Full time",
-      "nota": "Liderança global de advocacy e financiamento em saúde; português ou francês são diferenciais.",
-      "link": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Director--Global-Program-Advocacy-and-Communications--Health_B021849",
-      "fonte": "Portal Workday oficial da Gates Foundation. Achada com Gemini em 27/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-27"
-    },
-    {
       "id": "thomson-reuters-analista-tributario-exclusiva-para-pessoas-com-deficiencia-jreq205657-2026-11-27",
       "titulo": "Analista Tributário - Exclusiva para pessoas com deficiência (JREQ205657)",
       "organizacao": "Thomson Reuters",
@@ -2354,21 +2234,6 @@
       "nota": "Central estadual com ofertas contínuas, incluindo Comércio Exterior, Direito, Economia e Comunicação.",
       "link": "https://www.centraldeestagio.pr.gov.br/Pagina/Ofertas-de-Vagas-de-Estagio",
       "fonte": "Portal oficial da Central de Estágio do Paraná. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
-      "id": "cetesb-companhia-ambiental-do-estado-de-sao-paulo-concurso-publico-cetesb-editais-n-01-e-02-2026-advogado-analista-admin",
-      "titulo": "Concurso Público CETESB (Editais nº 01 e 02/2026) – Advogado, Analista Administrativo e Analista Ambiental",
-      "organizacao": "CETESB (Companhia Ambiental do Estado de São Paulo)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Efetivo (emprego público)",
-      "nota": "107 vagas de níveis médio e superior; inscrições pela Fundação Carlos Chagas (FCC).",
-      "link": "https://www.concursosfcc.com.br/concursoInscricaoAberta.html",
-      "fonte": "Portal oficial da Fundação Carlos Chagas (FCC). Achada com Gemini em 28/11/2026; confira no anúncio",
       "vistaEm": "2026-11-28"
     },
     {
@@ -2849,21 +2714,6 @@
       "nota": "3 vagas exclusivas para cidadãos brasileiros com graduação e fluência em japonês (JLPT N2/N1).",
       "link": "https://www.br.emb-japan.go.jp/itpr_pt/jet_cir_regulamento.html",
       "fonte": "Portal oficial da Embaixada do Japão no Brasil. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
-      "id": "companhia-ambiental-do-estado-de-sao-paulo-cetesb-concurso-publico-cetesb-advogado-analista-administrativo-e-analista-am",
-      "titulo": "Concurso Público CETESB — Advogado, Analista Administrativo e Analista Ambiental",
-      "organizacao": "Companhia Ambiental do Estado de São Paulo (CETESB)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Emprego público (107 vagas totais)",
-      "nota": "Vagas para Advogado (2), Analista Administrativo (10) e Analista Ambiental (66); inscrições via FCC.",
-      "link": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-lanca-concurso-publico-para-a-cetesb-com-107-vagas-em-12-regioes-do-estado/",
-      "fonte": "Portal oficial Agência SP / Governo de São Paulo. Achada com Gemini em 29/11/2026; confira no anúncio",
       "vistaEm": "2026-11-29"
     },
     {
@@ -3992,21 +3842,6 @@
       "vistaEm": "2026-12-01"
     },
     {
-      "id": "axia-energia-eletrobras-analista-de-novos-negocios-transmissao-iii-2026-12-01",
-      "titulo": "Analista de novos negócios - Transmissão III",
-      "organizacao": "AXIA Energia (Eletrobras)",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "Rio de Janeiro, RJ",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Efetivo",
-      "nota": "Estruturação, avaliação regulatória e econômico-financeira de investimentos em transmissão.",
-      "link": "https://axiaenergia.gupy.io/jobs/12664979?jobBoardSource=gupy_public_page",
-      "fonte": "Portal Gupy - AXIA Energia. Achada com Gemini em 01/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-01"
-    },
-    {
       "id": "enel-analista-pleno-operacao-e-manutencao-macae-2026-12-01",
       "titulo": "Analista Pleno Operação e Manutenção - Macaé",
       "organizacao": "Enel",
@@ -4064,21 +3899,6 @@
       "nota": "Escritório Ventura, Rio de Janeiro.",
       "link": "https://shell.wd3.myworkdayjobs.com/es/shellcareers/job/Rio-De-Janeiro---Ventura-Office/Gas-Commercial-Operations-Coordinator_R213402-1/apply/applyManually",
       "fonte": "Shell Workday. Achada com Gemini em 01/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-01"
-    },
-    {
-      "id": "globo-pessoa-advogada-pleno-distribuicao-e-afiliadas-vaga-exclusiva-para-pessoas-negras-2026-12-01",
-      "titulo": "Pessoa Advogada Pleno - Distribuição e Afiliadas - Vaga exclusiva para pessoas negras",
-      "organizacao": "Globo",
-      "campo": "comunicacao",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Efetivo",
-      "nota": "Contratos de distribuição e licenciamento de conteúdos no Brasil e no exterior.",
-      "link": "https://globo.gupy.io/jobs/12956598?jobBoardSource=gupy_public_page",
-      "fonte": "Portal Gupy - Globo. Achada com Gemini em 01/12/2026; confira no anúncio",
       "vistaEm": "2026-12-01"
     },
     {
@@ -4214,21 +4034,6 @@
       "nota": "Apoia projetos de pesquisa voltados à proteção, prevenção e enfrentamento ao feminicídio e às violências de gênero.",
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
       "fonte": "CNPq. Achada com Gemini em 02/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-02"
-    },
-    {
-      "id": "capes-coordenacao-de-aperfeicoamento-de-pessoal-de-nivel-superior-edital-n-21-2026-pdpg-parcerias-estrategicas-nos-estad",
-      "titulo": "Edital nº 21/2026 — PDPG Parcerias Estratégicas nos Estados VI: Rede de Pesquisa e Desenvolvimento da Região Nordeste",
-      "organizacao": "CAPES (Coordenação de Aperfeiçoamento de Pessoal de Nível Superior)",
-      "campo": "academia",
-      "tipo": "outro",
-      "local": "Região Nordeste, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Fomento a pesquisa e pós-graduação",
-      "nota": "Prazo de submissão de propostas prorrogado até 14/12/2026 (17h).",
-      "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2935989_sei_2935908_edital_21_2026___alteracao.pdf/@@display-file/file",
-      "fonte": "CAPES. Achada com Gemini em 02/12/2026; confira no anúncio",
       "vistaEm": "2026-12-02"
     },
     {
@@ -4547,21 +4352,6 @@
       "vistaEm": "2026-12-02"
     },
     {
-      "id": "rede-cerrado-coordenacao-tecnico-executiva-de-projetos-2026-12-14",
-      "titulo": "Coordenação Técnico-Executiva de Projetos",
-      "organizacao": "Rede Cerrado",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Brasília - DF",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Presencial (Termo de Referência)",
-      "nota": "Atuação presencial no Projeto Redes pela Conservação (Networks4Conservation), com início previsto em 01/01/2027.",
-      "link": "https://redecerrado.org.br/geral/rede-cerrado-abre-selecao-para-coordenacao-tecnico-executiva-de-projetos/",
-      "fonte": "Site Oficial Rede Cerrado. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "itau-social-fundacao-itau-analista-de-planejamento-e-controladoria-pleno-2027-02-23",
       "titulo": "Analista de Planejamento e Controladoria Pleno",
       "organizacao": "Itaú Social (Fundação Itaú)",
@@ -4589,21 +4379,6 @@
       "nota": "Publicada na Gupy da Fundação Itaú (mantenedora do Itaú Social) em 30/11/2026.",
       "link": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NjMzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Gupy Fundação Itaú. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "save-the-children-kumwe-hub-coordinator-2026-12-14",
-      "titulo": "Kumwe Hub Coordinator",
-      "organizacao": "Save the Children",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Quênia (elegibilidade Worldwide)",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Full-time",
-      "nota": "Vaga internacional com elegibilidade Worldwide (aceita brasileiros).",
-      "link": "https://www.savethechildren.net/careers/apply/details?jid=18349",
-      "fonte": "Save the Children Careers. Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
     {
@@ -4664,21 +4439,6 @@
       "nota": "Aberto a estudantes de graduação e pós-graduação do Brasil.",
       "link": "https://www.oecd.org/en/about/careers/internships.html",
       "fonte": "OECD Careers. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "prefeitura-municipal-de-porto-alegre-smap-residencia-tecnico-superior-smap-administracao-contabilidade-e-outras-areas-20",
-      "titulo": "Residência Técnico-Superior SMAP (Administração, Contabilidade e outras áreas)",
-      "organizacao": "Prefeitura Municipal de Porto Alegre (SMAP)",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Porto Alegre, RS",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Residência Técnico-Superior; bolsa R$ 2.500,00",
-      "nota": "Edital 129/2026 com 37 vagas + CR para graduados há até 5 anos. Banca: Fundatec.",
-      "link": "https://www.fundatec.org.br/portal/concursos/",
-      "fonte": "Fundatec. Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
     {
@@ -5342,51 +5102,6 @@
       "vistaEm": "2026-12-05"
     },
     {
-      "id": "cepal-eclac-intern-economic-affairs-2026-12-14",
-      "titulo": "Intern - Economic Affairs",
-      "organizacao": "CEPAL (ECLAC)",
-      "campo": "analise",
-      "tipo": "estagio",
-      "local": "Santiago, Chile (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Internship (I-1)",
-      "nota": "Estágio híbrido aberto a cidadãos de Estados-membros da ONU, incluindo brasileiros (Job ID 286815).",
-      "link": "https://careers.un.org/jobSearchDescription/286815",
-      "fonte": "UN Careers / CEPAL. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
-      "id": "cepal-eclac-desarrollo-de-un-marco-metodologico-para-integrar-el-financiamiento-en-las-politicas-de-desarrollo-productiv",
-      "titulo": "Desarrollo de un marco metodológico para integrar el financiamiento en las políticas de desarrollo productivo en México",
-      "organizacao": "CEPAL (ECLAC)",
-      "campo": "analise",
-      "tipo": "consultoria",
-      "local": "Cidade do México, México (Home based)",
-      "remoto": true,
-      "prazo": "2026-12-14",
-      "contrato": "Consultant (CON)",
-      "nota": "Consultoria remota/home-based aberta a candidatos internacionais (Job ID 289259).",
-      "link": "https://careers.un.org/jobSearchDescription/289259",
-      "fonte": "UN Careers / CEPAL. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
-      "id": "banco-mundial-world-bank-group-lead-private-sector-development-specialist-2026-12-14",
-      "titulo": "Lead Private Sector Development Specialist",
-      "organizacao": "Banco Mundial (World Bank Group)",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Open-Ended Staff - International Recruitment",
-      "nota": "Recrutamento internacional aberto a brasileiros (req39659).",
-      "link": "https://worldbankgroup.csod.com/ux/ats/careersite/10/home/requisition/39659?c=worldbankgroup",
-      "fonte": "World Bank Group Careers. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
       "id": "fmi-imf-2026-research-analyst-2026-12-31",
       "titulo": "2026 Research Analyst",
       "organizacao": "FMI (IMF)",
@@ -5444,21 +5159,6 @@
       "nota": "Inclui o cargo de Técnico – Comunicação Social – Nível Superior (retificado em 26/11/2026) e demais cargos administrativos.",
       "link": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-01-2026-abertura-do-concurso-publico-crp-05_0.pdf",
       "fonte": "FGV Conhecimento. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
-      "id": "prefeitura-municipal-de-porto-alegre-programa-de-residencia-tecnico-superior-2026-12-14",
-      "titulo": "Programa de Residência Técnico-Superior",
-      "organizacao": "Prefeitura Municipal de Porto Alegre",
-      "campo": "analise",
-      "tipo": "outro",
-      "local": "Porto Alegre, RS",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Residência Técnico-Superior 30h/semana até 12 meses (bolsa R$ 2.500,00 + auxílio-transporte)",
-      "nota": "37 vagas + CR para graduados há até 5 anos em Administração (10 + CR), Contabilidade (5 + CR), Arquitetura e Engenharias. Prova on-line em 24/01/2027.",
-      "link": "https://prefeitura.poa.br/smap/noticias/processo-seletivo-para-programa-de-residencia-tecnico-superior-tem-inscricoes-ate-o",
-      "fonte": "Prefeitura de Porto Alegre. Achada com Gemini em 05/12/2026; confira no anúncio",
       "vistaEm": "2026-12-05"
     },
     {
@@ -6872,21 +6572,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "unops-brasil-hr-intern-5427-2026-12-14",
-      "titulo": "HR Intern (5427)",
-      "organizacao": "UNOPS Brasil",
-      "campo": "organismos",
-      "tipo": "estagio",
-      "local": "Brasília, DF",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Internship (6 meses)",
-      "nota": "Apoio ao escritório de Brasília na área de People & Culture.",
-      "link": "https://careers.unops.org/careersmarketplace/JobDetail/HR-Internship/5427",
-      "fonte": "UNOPS Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "unv-outreach-support-for-volunteer-mobilization-profile-creation-2026-12-22",
       "titulo": "Outreach Support for Volunteer Mobilization & Profile Creation",
       "organizacao": "UNV",
@@ -7829,21 +7514,6 @@
       "nota": "Para estudantes de RI, Ciência Política, Gestão de Políticas Públicas; bolsa R$ 1.508,42.",
       "link": "https://www.gov.br/mma/pt-br/acesso-a-informacao/oportunidades-de-estagio/oportunidade-de-estagio-2026/vagas-abertas/VAGA-3614",
       "fonte": "Portal Gov.br (MMA). Achada com Gemini em 11/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-11"
-    },
-    {
-      "id": "companhia-ambiental-do-estado-de-sao-paulo-cetesb-concurso-publico-cetesb-107-vagas-2026-12-14",
-      "titulo": "Concurso Público CETESB — 107 vagas",
-      "organizacao": "Companhia Ambiental do Estado de São Paulo (CETESB)",
-      "campo": "analise",
-      "tipo": "concurso",
-      "local": "São Paulo (SP)",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "CLT / Concurso Público",
-      "nota": "Inclui Advogado, Analista Administrativo e Analista Ambiental (banca FCC).",
-      "link": "https://www.concursosfcc.com.br/concursos/cetes126/",
-      "fonte": "Fundação Carlos Chagas (FCC). Achada com Gemini em 11/12/2026; confira no anúncio",
       "vistaEm": "2026-12-11"
     },
     {
@@ -8957,21 +8627,6 @@
       "vistaEm": "2026-12-12"
     },
     {
-      "id": "green-climate-fund-gcf-senior-fiduciary-consultant-remote-2026-12-14",
-      "titulo": "Senior Fiduciary Consultant (Remote)",
-      "organizacao": "Green Climate Fund (GCF)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Global",
-      "remoto": true,
-      "prazo": "2026-12-14",
-      "contrato": "Consultoria (máx. 120 dias em 12 meses)",
-      "nota": "Avaliações fiduciárias e institucionais em países em desenvolvimento.",
-      "link": "https://jobs.consultant.greenclimate.fund/job/Remote-%28Remote%29-Senior-Fiduciary-Consultant%28Remote%29-Extended/1459560533/",
-      "fonte": "GCF Consultancy Portal. Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
       "id": "green-climate-fund-gcf-chairperson-of-the-gcf-appeals-committee-2026-12-15",
       "titulo": "Chairperson of the GCF Appeals Committee",
       "organizacao": "Green Climate Fund (GCF)",
@@ -9000,21 +8655,6 @@
       "link": "https://jobs.consultant.greenclimate.fund/job/Remote-%28Remote%29-Liaison-Officer-for-Uganda-%28Re-advertised%29/1464142233/",
       "fonte": "GCF Consultancy Portal. Achada com Gemini em 12/12/2026; confira no anúncio",
       "vistaEm": "2026-12-12"
-    },
-    {
-      "id": "avsi-brasil-coletor-a-recife-pe-2026-12-14",
-      "titulo": "Coletor(a) - Recife/PE",
-      "organizacao": "AVSI Brasil",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Recife, PE, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "CLT",
-      "nota": "2 posições presenciais em Recife (PE).",
-      "link": "https://avsibrasil.vagas.solides.com.br/vaga/963608",
-      "fonte": "Sólides / AVSI Brasil. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
     },
     {
       "id": "avsi-brasil-estagiario-ensino-superior-salvador-ba-2026-12-17",
@@ -9494,21 +9134,6 @@
       "nota": "Faculdade de Ciências Aplicadas (FCA).",
       "link": "https://www.sg.unicamp.br/concursos/?status=todos-os-status&titulo=concursos-para-professor-titular",
       "fonte": "UNICAMP. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "ifpr-professor-substituto-historia-edital-dg-foz-ifpr-n-160-2026-2026-12-14",
-      "titulo": "Professor Substituto - História (Edital DG/FOZ/IFPR nº 160/2026)",
-      "organizacao": "IFPR",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Foz do Iguaçu, PR, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Temporário (40h/semana)",
-      "nota": "Campus Foz do Iguaçu; área de História.",
-      "link": "https://ifpr.edu.br/foz-do-iguacu/ifpr-foz-abre-inscricoes-para-concurso-de-professor-substituto-na-area-de-historia/",
-      "fonte": "IFPR. Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
@@ -10037,21 +9662,6 @@
       "vistaEm": "2026-12-14"
     },
     {
-      "id": "fundo-verde-para-o-clima-gcf-senior-fiduciary-consultant-remote-extended-2026-12-14",
-      "titulo": "Senior Fiduciary Consultant (Remote) - Extended",
-      "organizacao": "Fundo Verde para o Clima (GCF)",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Remoto",
-      "remoto": true,
-      "prazo": "2026-12-14",
-      "contrato": "Consultoria Individual",
-      "nota": "Consultoria remota internacional no portal oficial de consultorias do GCF (prazo encerra hoje, 2026-12-14).",
-      "link": "https://jobs.consultant.greenclimate.fund/go/CONSULTANCY-JOBS/2829701/",
-      "fonte": "jobs.consultant.greenclimate.fund. Achada com Gemini em 14/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-14"
-    },
-    {
       "id": "conselho-administrativo-de-defesa-economica-cade-consultoria-tecnica-especializada-em-defesa-da-concorrencia-atualizacao",
       "titulo": "Consultoria Técnica Especializada em Defesa da Concorrência (Atualização do Guia de TCC)",
       "organizacao": "Conselho Administrativo de Defesa Econômica (CADE)",
@@ -10439,21 +10049,6 @@
       "nota": "Inscrições em fluxo contínuo (roster); aberto a nacionais de países-membros da OMC (inclui Brasil).",
       "link": "https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm",
       "fonte": "WTO Careers. Achada com Gemini em 14/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-14"
-    },
-    {
-      "id": "unesco-brasil-914brz1155-edital-65-2026-secadi-impactos-psicossociais-2026-12-14",
-      "titulo": "914BRZ1155 Edital 65/2026 - SECADI impactos psicossociais",
-      "organizacao": "UNESCO Brasil",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Brasil",
-      "remoto": false,
-      "prazo": "2026-12-14",
-      "contrato": "Consultoria por produto",
-      "nota": "Estudo sobre impactos psicossociais junto à SECADI.",
-      "link": "https://roster.brasilia.unesco.org/app/selection-process-list",
-      "fonte": "Roster UNESCO Brasil. Achada com Gemini em 14/12/2026; confira no anúncio",
       "vistaEm": "2026-12-14"
     },
     {
