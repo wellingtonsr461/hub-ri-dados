@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-26",
+  "conferidoEm": "2026-12-30",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -215,21 +215,6 @@
       "inscricoesAte": null,
       "link": "https://ppgdireito.ufc.br/wp-content/uploads/2026/07/edital-selecao-turmas-2027-ppgd-ufc-assinado.pdf",
       "fonte": "Edital de seleção das turmas 2027 do PPGD-UFC; as datas de inscrição não foram lidas"
-    },
-    {
-      "id": "furg-direito-2027",
-      "programa": "Direito (mestrado)",
-      "area": "direito",
-      "instituicao": "Universidade Federal do Rio Grande (FURG)",
-      "esfera": "federal",
-      "niveis": [
-        "mestrado"
-      ],
-      "ingresso": "2027",
-      "inscricoesDe": "2026-08-10",
-      "inscricoesAte": "2026-08-31",
-      "link": "https://www.furg.br/arquivos/Editais/27-08-2026-ProcessoSeletivo_2027-mestrado-fadir-furg.pdf",
-      "fonte": "Processo seletivo 2027 do mestrado em Direito da FURG, segundo resultado de busca (inscrições de 10/08 a 31/08/2026); o PDF não foi aberto"
     },
     {
       "id": "ufmg-administracao-2027",
@@ -1057,6 +1042,21 @@
       "inscricoesAte": "2027-01-14",
       "link": "https://ufr.edu.br/ppgeo/wp-content/uploads/2026/12/SEI_0826324_EDITAL_122.pdf",
       "fonte": "Edital oficial PROPGP/REITORIA/UFR nº 122/2026 publicado no site do PPGEO/UFR (15 vagas remanescentes; sem taxa de inscrição; inscrições via SEI). Achado com Gemini em 26/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-ceara-ifce-mestrado-academico-em-meio-ambiente-campus-juazeiro-do-",
+      "programa": "Mestrado Acadêmico em Meio Ambiente (Campus Juazeiro do Norte)",
+      "area": "meio-ambiente",
+      "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "2027",
+      "inscricoesDe": "2026-12-30",
+      "inscricoesAte": "2027-01-18",
+      "link": "https://portal.ifce.edu.br/campus/juazeirodonorte/not%C3%ADcias/ifce-oferta-vagas-para-mestrado-em-meio-ambiente/",
+      "fonte": "Notícia oficial do IFCE Campus Juazeiro do Norte publicada em 29/12/2026 (18 vagas em duas linhas de pesquisa; aberto a graduados de cursos reconhecidos pelo MEC; duração de 24 meses). Achado com Gemini em 30/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
