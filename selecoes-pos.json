@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-30",
+  "conferidoEm": "2026-12-31",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -1057,6 +1057,21 @@
       "inscricoesAte": "2027-01-18",
       "link": "https://portal.ifce.edu.br/campus/juazeirodonorte/not%C3%ADcias/ifce-oferta-vagas-para-mestrado-em-meio-ambiente/",
       "fonte": "Notícia oficial do IFCE Campus Juazeiro do Norte publicada em 29/12/2026 (18 vagas em duas linhas de pesquisa; aberto a graduados de cursos reconhecidos pelo MEC; duração de 24 meses). Achado com Gemini em 30/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "instituto-federal-do-triangulo-mineiro-iftm-doutorado-profissional-em-educacao-tecnologica-ppget-edital-n-24-2026-1-seme",
+      "programa": "Doutorado Profissional em Educação Tecnológica (PPGET — Edital nº 24/2026)",
+      "area": "politicas-publicas",
+      "instituicao": "Instituto Federal do Triângulo Mineiro (IFTM)",
+      "esfera": "federal",
+      "niveis": [
+        "doutorado"
+      ],
+      "ingresso": "1º semestre de 2027",
+      "inscricoesDe": null,
+      "inscricoesAte": "2027-01-21",
+      "link": "https://iftm.edu.br/noticias/2026/12/30/iftm-campus-uberaba-esta-com-inscricoes-abertas-para-132-vagas-em-cursos-de-mestrado-e-doutorado",
+      "fonte": "Notícia oficial do IFTM Campus Uberaba publicada em 30/12/2026 (12 vagas regulares; abrange gestão e políticas públicas voltadas à educação profissional e tecnológica; taxa de R$ 80,00 com isenção até 18/01/2027). Achado com Gemini em 31/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }
