@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2026-12-31",
+  "conferidoEm": "2027-01-02",
   "selecoes": [
     {
       "id": "ufg-ppgadm-2027",
@@ -1072,6 +1072,51 @@
       "inscricoesAte": "2027-01-21",
       "link": "https://iftm.edu.br/noticias/2026/12/30/iftm-campus-uberaba-esta-com-inscricoes-abertas-para-132-vagas-em-cursos-de-mestrado-e-doutorado",
       "fonte": "Notícia oficial do IFTM Campus Uberaba publicada em 30/12/2026 (12 vagas regulares; abrange gestão e políticas públicas voltadas à educação profissional e tecnológica; taxa de R$ 80,00 com isenção até 18/01/2027). Achado com Gemini em 31/12/2026; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-do-abc-ufabc-programa-de-pos-graduacao-em-relacoes-internacionais-pri-ingresso-2027-2-2-quadrimestr",
+      "programa": "Programa de Pós-Graduação em Relações Internacionais (PRI — Ingresso 2027.2)",
+      "area": "ri",
+      "instituicao": "Universidade Federal do ABC (UFABC)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "2º quadrimestre de 2027 (2027.2)",
+      "inscricoesDe": "2027-01-11",
+      "inscricoesAte": "2027-02-15",
+      "link": "https://sig.ufabc.edu.br/sigaa/public/processo_seletivo/lista.jsf?aba=p-processo&nivel=S",
+      "fonte": "SIGAA oficial da UFABC (21 vagas para alunos regulares no Mestrado em Relações Internacionais). Achado com Gemini em 02/01/2027; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-de-campina-grande-ufcg-programa-de-pos-graduacao-em-historia-ppgh-edital-n-61-2026-1-semestre-de-20",
+      "programa": "Programa de Pós-Graduação em História (PPGH — Edital nº 61/2026)",
+      "area": "historia",
+      "instituicao": "Universidade Federal de Campina Grande (UFCG)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "1º semestre de 2027 (2027.1)",
+      "inscricoesDe": "2027-01-02",
+      "inscricoesAte": "2027-02-02",
+      "link": "https://sigaa.ufcg.edu.br/sigaa/public/processo_seletivo/lista.jsf?aba=p-stricto&nivel=S",
+      "fonte": "SIGAA oficial da UFCG (40 vagas no Mestrado em História, Turma 2027.1). Achado com Gemini em 02/01/2027; o edital não foi aberto pelo Hub RI: confira as datas nele"
+    },
+    {
+      "id": "universidade-federal-de-alfenas-unifal-mg-programa-de-pos-graduacao-em-economia-ppge-edital-n-21-2026-copg-prppg-2027",
+      "programa": "Programa de Pós-Graduação em Economia (PPGE — Edital nº 21/2026 COPG/PRPPG)",
+      "area": "economia",
+      "instituicao": "Universidade Federal de Alfenas (UNIFAL-MG)",
+      "esfera": "federal",
+      "niveis": [
+        "mestrado"
+      ],
+      "ingresso": "2027",
+      "inscricoesDe": "2027-01-02",
+      "inscricoesAte": "2027-01-31",
+      "link": "https://www.unifal-mg.edu.br/ppge/wp-content/uploads/sites/138/2026/11/EDITAL-PPGE-CORRETO.pdf",
+      "fonte": "Edital oficial PPGE/COPG/PRPPG nº 21/2026 publicado no site da UNIFAL-MG (inscrições até 23h59min de 31/01/2027). Achado com Gemini em 02/01/2027; o edital não foi aberto pelo Hub RI: confira as datas nele"
     }
   ]
 }

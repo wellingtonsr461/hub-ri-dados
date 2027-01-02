@@ -1447,6 +1447,30 @@
       "lidoEm": "2027-01-01",
       "adicionadas": 0,
       "recusadas": 0
+    },
+    {
+      "id": "1lb4p9JLCENQhenALScGnSIO71AZPIOIBSORLBJ2VpGI",
+      "titulo": "HUBRI vagas-todas 2027-01-02",
+      "modificadoEm": "2027-01-02T08:07:58.610Z",
+      "lidoEm": "2027-01-02",
+      "adicionadas": 0,
+      "recusadas": 168
+    },
+    {
+      "id": "1-MztC-H8VdSA0L-agbF4R4ptLUCdJx4Ez6fTXAODOHM",
+      "titulo": "HUBRI vagas-consultorias 2027-01-02",
+      "modificadoEm": "2027-01-02T08:08:05.039Z",
+      "lidoEm": "2027-01-02",
+      "adicionadas": 0,
+      "recusadas": 24
+    },
+    {
+      "id": "1BoVzVfhlm8EsQBAflv2ssBWza9QiLjYyeIUiF8HzAoM",
+      "titulo": "HUBRI selecoes-pos 2027-01-02",
+      "modificadoEm": "2027-01-02T08:08:34.120Z",
+      "lidoEm": "2027-01-02",
+      "adicionadas": 3,
+      "recusadas": 0
     }
   ]
 }

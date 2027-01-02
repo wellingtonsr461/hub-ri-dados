@@ -1,5 +1,5 @@
 {
-  "conferidoEm": "2027-01-01",
+  "conferidoEm": "2027-01-02",
   "vagas": [
     {
       "id": "tozzinifreire-advogados-estagiario-de-direito-direito-administrativo-e-regulatorio-2026-11-01",
@@ -30,96 +30,6 @@
       "link": "https://imdepa.gupy.io/job/eyJqb2JJZCI6MTI4OTIzMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Página oficial de carreiras da IMDEPA no Gupy (imdepa.gupy.io). Achada com Gemini em 14/11/2026; confira no anúncio",
       "vistaEm": "2026-11-14"
-    },
-    {
-      "id": "pucpr-analista-de-contratos-internacionais-pl-exclusiva-pcd-2026-11-18",
-      "titulo": "Analista de Contratos Internacionais Pl. - Exclusiva PCD",
-      "organizacao": "PUCPR",
-      "campo": "academia",
-      "tipo": "efetivo",
-      "local": "Curitiba, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT (vaga exclusiva PCD)",
-      "nota": "Gestão e tradução de acordos de cooperação internacional acadêmica para graduados em Relações Internacionais, Direito, Comércio Exterior ou áreas correlatas.",
-      "link": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI5MDUxNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial de carreiras da PUCPR no Gupy (pucpr.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
-    },
-    {
-      "id": "puc-sp-edital-de-selecao-de-professores-as-area-de-relacoes-internacionais-vagas-afirmativas-para-negros-as-pretos-as-e-",
-      "titulo": "EDITAL DE SELEÇÃO DE PROFESSORES (AS) - ÁREA DE RELAÇÕES INTERNACIONAIS - Vagas Afirmativas para Negros/as- Pretos/as e Pardos/as",
-      "organizacao": "PUC-SP",
-      "campo": "academia",
-      "tipo": "efetivo",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de docente (vaga afirmativa para pessoas negras)",
-      "nota": "Edital de seleção de docentes para a área de Relações Internacionais na PUC-SP.",
-      "link": "https://pucsp.gupy.io/jobs/12848449?jobBoardSource=gupy_public_page",
-      "fonte": "Página oficial de carreiras da PUC-SP no Gupy (pucsp.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
-    },
-    {
-      "id": "fundacao-itau-coordenador-a-de-relacoes-institucionais-2026-11-18",
-      "titulo": "Coordenador (a) de Relações Institucionais",
-      "organizacao": "Fundação Itaú",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato em regime CLT",
-      "nota": "Coordenação de relações institucionais e parcerias estratégicas na Fundação Itaú.",
-      "link": "https://fundacaoitau.gupy.io/jobs/12785140?jobBoardSource=gupy_public_page",
-      "fonte": "Página oficial de carreiras da Fundação Itaú no Gupy (fundacaoitau.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
-    },
-    {
-      "id": "kordsa-estagio-em-comercio-exterior-2026-11-18",
-      "titulo": "Estágio em Comércio Exterior",
-      "organizacao": "Kordsa",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": null,
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio",
-      "nota": "Estágio em comércio exterior, cotações com fornecedores e acompanhamento de importações para estudantes de RI ou Comércio Exterior.",
-      "link": "https://kordsa.gupy.io/jobs/12714072?jobBoardSource=gupy_public_page",
-      "fonte": "Página oficial de carreiras da Kordsa no Gupy (kordsa.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
-    },
-    {
-      "id": "igc-estagiario-comercial-exportacao-filial-sao-paulo-2026-11-18",
-      "titulo": "Estagiário Comercial Exportação (Filial São Paulo)",
-      "organizacao": "IGC",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio (modelo híbrido)",
-      "nota": "Estágio na área comercial de exportação de café solúvel para estudantes de Relações Internacionais, Comércio Exterior ou Economia.",
-      "link": "https://igc.gupy.io/jobs/12627598?jobBoardSource=gupy_public_page",
-      "fonte": "Página oficial de carreiras da IGC no Gupy (igc.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
-    },
-    {
-      "id": "nidec-estagio-em-global-logistics-improvement-2026-11-18",
-      "titulo": "Estágio em Global Logistics Improvement",
-      "organizacao": "Nidec",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": null,
-      "remoto": false,
-      "prazo": null,
-      "contrato": "Contrato de estágio presencial",
-      "nota": "Apoio a projetos de melhoria em logística internacional, análise de dados e indicadores globais para estudantes de Comércio Exterior ou Logística.",
-      "link": "https://nidecga-br.gupy.io/job/eyJqb2JJZCI6MTI4MDAzMzgsInNvdXJjZSI6InRhbGVudCJ9?jobBoardSource=talent",
-      "fonte": "Página oficial de carreiras da Nidec no Gupy (nidecga-br.gupy.io). Achada com Gemini em 18/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-18"
     },
     {
       "id": "aegea-saneamento-analista-de-projetos-sociais-2026-11-19",
@@ -1079,21 +989,6 @@
       "nota": "Apoia projetos institucionais de internacionalização de ICTs mineiras, coordenados por diretor de relações internacionais e pró-reitor de pesquisa ou pós-graduação.",
       "link": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-19-2026-minas-para-o-mundo-chamada-institucional-de-fomento-a-internacionalizacao-da-cti-mineira-2027-2031",
       "fonte": "Página oficial da Chamada 19/2026 no portal da FAPEMIG com submissões abertas até 12/02/2027. Achada com Gemini em 25/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-25"
-    },
-    {
-      "id": "jbs-seara-analista-de-importacao-seara-2026-12-18",
-      "titulo": "Analista de Importação - Seara",
-      "organizacao": "JBS (Seara)",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Itajaí, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo",
-      "nota": "Foco em despacho aduaneiro (LI, DI, LPCO e DUIMP), classificação fiscal e legislação aduaneira; exige ensino superior completo em Comércio Exterior, Logística ou áreas correlatas.",
-      "link": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTI5Mzg0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Página oficial da vaga na plataforma Gupy da JBS, publicada em 24/11/2026 com inscrições abertas até 18/12/2026. Achada com Gemini em 25/11/2026; confira no anúncio",
       "vistaEm": "2026-11-25"
     },
     {
@@ -2207,21 +2102,6 @@
       "vistaEm": "2026-11-28"
     },
     {
-      "id": "amcham-brasil-analista-comercial-de-capacitacao-empresarial-jr-curitiba-2026-12-18",
-      "titulo": "Analista Comercial de Capacitação Empresarial Jr - Curitiba",
-      "organizacao": "Amcham Brasil",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Curitiba, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo",
-      "nota": "Desenvolvimento de negócios e relacionamento na Amcham Academy (modelo híbrido 3x presencial/semana).",
-      "link": "https://amchamcarreiras.gupy.io/job/eyJqb2JJZCI6MTI0NjU0NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Portal oficial da Amcham Brasil na Gupy. Achada com Gemini em 28/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-28"
-    },
-    {
       "id": "the-global-fund-legal-counsel-gl-d-2026-11-28",
       "titulo": "Legal Counsel (GL D)",
       "organizacao": "The Global Fund",
@@ -2519,21 +2399,6 @@
       "nota": "Recrutamento internacional ONU (categoria P-3, aberto a cidadãos brasileiros). Unidade de Energia da Divisão de Recursos Naturais.",
       "link": "https://careers.un.org/jobSearchDescription/288438",
       "fonte": "Portal oficial UN Careers. Achada com Gemini em 29/11/2026; confira no anúncio",
-      "vistaEm": "2026-11-29"
-    },
-    {
-      "id": "embaixada-do-japao-no-brasil-japan-exchange-and-teaching-programme-jet-2027-cir-coordinator-for-international-relations-",
-      "titulo": "Japan Exchange and Teaching Programme (JET) – 2027 (CIR - Coordinator for International Relations)",
-      "organizacao": "Embaixada do Japão no Brasil",
-      "campo": "diplomacia",
-      "tipo": "outro",
-      "local": "Japão",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Contrato inicial de 1 ano (renovável até 5 anos)",
-      "nota": "3 vagas exclusivas para cidadãos brasileiros com graduação e fluência em japonês (JLPT N2/N1).",
-      "link": "https://www.br.emb-japan.go.jp/itpr_pt/jet_cir_regulamento.html",
-      "fonte": "Portal oficial da Embaixada do Japão no Brasil. Achada com Gemini em 29/11/2026; confira no anúncio",
       "vistaEm": "2026-11-29"
     },
     {
@@ -3422,21 +3287,6 @@
       "vistaEm": "2026-12-01"
     },
     {
-      "id": "universidade-federal-rural-da-amazonia-ufra-professor-do-magisterio-superior-administracao-e-outras-areas-edital-n-10-20",
-      "titulo": "Professor do Magistério Superior (Administração e outras áreas – Edital nº 10/2026)",
-      "organizacao": "Universidade Federal Rural da Amazônia (UFRA)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Belém e campi do interior, PA",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo",
-      "nota": "57 vagas efetivas distribuídas em 6 campi, incluindo Administração. Inscrições de 04/12/2026 a 18/12/2026.",
-      "link": "https://novo.ufra.edu.br/index.php?option=com_content&view=article&id=4261&catid=17&Itemid=121",
-      "fonte": "UFRA. Achada com Gemini em 01/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-01"
-    },
-    {
       "id": "raizen-analista-de-sustentabilidade-i-2027-01-03",
       "titulo": "Analista de Sustentabilidade I",
       "organizacao": "Raízen",
@@ -4262,21 +4112,6 @@
       "vistaEm": "2026-12-03"
     },
     {
-      "id": "universidade-federal-rural-da-amazonia-ufra-concurso-publico-para-professor-do-magisterio-superior-edital-n-10-2026-57-v",
-      "titulo": "Concurso Público para Professor do Magistério Superior — Edital nº 10/2026 (57 vagas)",
-      "organizacao": "Universidade Federal Rural da Amazônia (UFRA)",
-      "campo": "academia",
-      "tipo": "concurso",
-      "local": "Belém e campi regionais, PA",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo 40h DE",
-      "nota": "Inclui vaga em Sociedade, Ambiente e Sustentabilidade (Economia Ambiental e Desenvolvimento Sustentável).",
-      "link": "https://concursopublico.ufra.edu.br/index.php?option=com_content&view=article&id=216&catid=17&Itemid=296",
-      "fonte": "UFRA. Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
       "id": "capes-edital-n-11-2026-programa-catedra-jorge-amado-capes-universidade-de-havana-2026-12-30",
       "titulo": "Edital nº 11/2026 — Programa Cátedra Jorge Amado (CAPES/Universidade de Havana)",
       "organizacao": "CAPES",
@@ -4348,36 +4183,6 @@
       "contrato": "CLT",
       "nota": "Área de Políticas Públicas e Relações Governamentais; exige graduação em RI, Direito ou Administração.",
       "link": "https://amchamcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NzM2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Amcham Brasil (Gupy). Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "amcham-brasil-analista-comercial-jr-recife-2026-12-18",
-      "titulo": "Analista Comercial Jr - Recife",
-      "organizacao": "Amcham Brasil",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Recife - PE (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "CLT",
-      "nota": "Aceita graduação completa ou cursando em Relações Internacionais, Administração ou RP.",
-      "link": "https://amchamcarreiras.gupy.io/jobs/12746162?jobBoardSource=gupy_public_page",
-      "fonte": "Amcham Brasil (Gupy). Achada com Gemini em 03/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "amcham-brasil-analista-de-eventos-e-conteudo-jr-belo-horizonte-2026-12-18",
-      "titulo": "Analista de Eventos e Conteúdo Jr - Belo Horizonte",
-      "organizacao": "Amcham Brasil",
-      "campo": "comunicacao",
-      "tipo": "efetivo",
-      "local": "Nova Lima - MG (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "CLT",
-      "nota": "Atuação com eventos e conteúdo empresarial na regional de Minas Gerais da Amcham Brasil.",
-      "link": "https://amchamcarreiras.gupy.io/jobs/12778166?jobBoardSource=gupy_public_page",
       "fonte": "Amcham Brasil (Gupy). Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
     },
@@ -4545,21 +4350,6 @@
       "link": "https://bloomberg.avature.net/careers/JobDetail/2027-Analytics-Sales-Sao-Paulo/45729",
       "fonte": "Bloomberg Careers (Avature ATS). Achada com Gemini em 03/12/2026; confira no anúncio",
       "vistaEm": "2026-12-03"
-    },
-    {
-      "id": "consulado-geral-da-suica-em-sao-paulo-assistente-administrativo-a-da-chancelaria-100-2026-12-18",
-      "titulo": "Assistente Administrativo(a) da Chancelaria (100%)",
-      "organizacao": "Consulado-Geral da Suíça em São Paulo",
-      "campo": "diplomacia",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Contratado local (100%)",
-      "nota": "Exige ótimo domínio de português e fluência em ao menos uma língua oficial da Suíça.",
-      "link": "https://www.schweiz-brasilien.eda.admin.ch/pt/trabalhe-conosco",
-      "fonte": "DFAE / Representações da Suíça no Brasil. Achada com Gemini em 04/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-04"
     },
     {
       "id": "bndes-programa-de-estagio-bndes-edital-01-2026-2027-01-06",
@@ -4742,21 +4532,6 @@
       "vistaEm": "2026-12-04"
     },
     {
-      "id": "thomson-reuters-key-account-manager-global-trade-tax-2026-12-18",
-      "titulo": "Key Account Manager (Global Trade & Tax)",
-      "organizacao": "Thomson Reuters",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "São Paulo - SP",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo (Full time / Híbrido)",
-      "nota": "Gestão de contas enterprise para soluções de Tax e Global Trade (Comércio Exterior).",
-      "link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Key-Account-Manager_JREQ205822-1",
-      "fonte": "Workday oficial Thomson Reuters. Achada com Gemini em 04/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-04"
-    },
-    {
       "id": "estadao-analista-de-marketing-jr-2026-12-27",
       "titulo": "Analista de Marketing Jr.",
       "organizacao": "Estadão",
@@ -4889,21 +4664,6 @@
       "nota": "Para graduados entre jan/2025 e dez/2026; exige inglês fluente e mobilidade na América Latina.",
       "link": "https://careers.cargill.com/vi/c%C3%B4ng-vi%E1%BB%87c/sao-paulo/trainee-2027-trading-and-merchandising-trainee-sao-paulo-sp/23251/102160280096",
       "fonte": "Cargill Careers. Achada com Gemini em 05/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-05"
-    },
-    {
-      "id": "csn-companhia-siderurgica-nacional-analista-comercial-2026-12-18",
-      "titulo": "Analista Comercial",
-      "organizacao": "CSN (Companhia Siderúrgica Nacional)",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "Mogi das Cruzes - SP",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "CLT / Presencial",
-      "nota": "Exige superior completo em Comércio Exterior, Administração, Economia ou Ciências Contábeis.",
-      "link": "https://csn.gupy.io/jobs/12746202?jobBoardSource=gupy_portal",
-      "fonte": "Gupy (CSN). Achada com Gemini em 05/12/2026; confira no anúncio",
       "vistaEm": "2026-12-05"
     },
     {
@@ -5192,36 +4952,6 @@
       "vistaEm": "2026-12-06"
     },
     {
-      "id": "caf-programa-prodes-jovens-profissionais-2027-2026-12-18",
-      "titulo": "Programa PRODES+ (Jovens Profissionais 2027)",
-      "organizacao": "CAF",
-      "campo": "organismos",
-      "tipo": "trainee",
-      "local": "América Latina e Caribe (Híbrido)",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Emprego temporário (18 meses)",
-      "nota": "Exige pós-graduação concluída ou em conclusão; espanhol e inglês (português desejável).",
-      "link": "https://www.caf.com/pt/especiales/prodesplus/",
-      "fonte": "CAF Portal Oficial. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "oea-cidh-human-rights-consultant-specific-funds-cidh-2026-12-18",
-      "titulo": "Human Rights Consultant (Specific Funds) - CIDH",
-      "organizacao": "OEA / CIDH",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Consultoria (Specific Funds)",
-      "nota": "Aberta a nacionais dos Estados membros da OEA (inclui Brasil).",
-      "link": "https://www.oas.org/pt/CIDH/jsForm/?File=/pt/CIDH/empleo/empregos.asp",
-      "fonte": "OEA / CIDH Empregos. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
       "id": "ministerio-do-meio-ambiente-e-mudanca-do-clima-mma-estagio-na-assessoria-internacional-asin-vaga-n-3184-2026-12-06",
       "titulo": "Estágio na Assessoria Internacional (ASIN) - Vaga nº 3184",
       "organizacao": "Ministério do Meio Ambiente e Mudança do Clima (MMA)",
@@ -5234,21 +4964,6 @@
       "nota": "Para estudantes de Relações Internacionais, Letras Inglês ou Direito a partir do 4º semestre; apoio em eventos internacionais e processos SEI.",
       "link": "https://www.gov.br/mma/pt-br/acesso-a-informacao/oportunidades-de-estagio/oportunidade-de-estagio-2026/vagas-abertas/VAGA-3184",
       "fonte": "Ministério do Meio Ambiente e Mudança do Clima. Achada com Gemini em 06/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-06"
-    },
-    {
-      "id": "fgv-cpdoc-prestacao-de-servicos-de-pesquisa-curadoria-e-difusao-de-acervos-pj-2026-12-18",
-      "titulo": "Prestação de Serviços de Pesquisa, Curadoria e Difusão de Acervos (PJ)",
-      "organizacao": "FGV CPDOC",
-      "campo": "academia",
-      "tipo": "consultoria",
-      "local": "Rio de Janeiro - RJ",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Prestação de serviços especializados (12 meses, pessoa jurídica)",
-      "nota": "Projeto Acervos Presidenciais do CPDOC (Edital Iphan nº 11/2025); prevê equipe com pesquisadores de nível mestrado e educadores.",
-      "link": "https://cpdoc.fgv.br/noticias/chamada-para-apresentacao-propostas-servicos-educacao-patrimonial-difusao-acervos",
-      "fonte": "FGV CPDOC. Achada com Gemini em 06/12/2026; confira no anúncio",
       "vistaEm": "2026-12-06"
     },
     {
@@ -5609,21 +5324,6 @@
       "nota": "Atuação no escritório do Rio de Janeiro/RJ, liderando a equipe de doações individuais e integrando estratégias globais de captação.",
       "link": "https://www.actionaid.org.br/trabalhe-conosco/coordenadora-de-mobilizacao-de-recursos/",
       "fonte": "ActionAid Brasil. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
-      "id": "oea-organizacao-dos-estados-americanos-cybersecurity-innovation-and-accessibility-consultant-cfr-43-26-cicte-2026-12-18",
-      "titulo": "Cybersecurity Innovation and Accessibility Consultant (CFR/43/26 - CICTE)",
-      "organizacao": "OEA (Organização dos Estados Americanos)",
-      "campo": "seguranca",
-      "tipo": "consultoria",
-      "local": "Washington, D.C., EUA",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Consultoria",
-      "nota": "Chamada de currículos para o Comitê Interamericano contra o Terrorismo (CICTE); aberta a nacionais dos Estados-membros da OEA.",
-      "link": "https://www.oas.org/dhrs/consultancy.htm",
-      "fonte": "OAS Department of Human Resources. Achada com Gemini em 09/12/2026; confira no anúncio",
       "vistaEm": "2026-12-09"
     },
     {
@@ -6167,21 +5867,6 @@
       "vistaEm": "2026-12-09"
     },
     {
-      "id": "undrr-onu-communication-and-social-media-intern-289760-2026-12-18",
-      "titulo": "Communication and Social Media Intern (289760)",
-      "organizacao": "UNDRR (ONU)",
-      "campo": "comunicacao",
-      "tipo": "estagio",
-      "local": "Cidade do Panamá (Home-based)",
-      "remoto": true,
-      "prazo": "2026-12-18",
-      "contrato": "Internship (I-1)",
-      "nota": "Modalidade Home-based para escritório regional das Américas.",
-      "link": "https://careers.un.org/jobSearchDescription/289760",
-      "fonte": "UN Careers. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
       "id": "bid-idb-pec-consultant-politicas-de-ciencia-tecnologia-e-inovacao-estado-do-amapa-2026-12-21",
       "titulo": "PEC Consultant - Políticas de Ciência, Tecnologia e Inovação (Estado do Amapá)",
       "organizacao": "BID (IDB)",
@@ -6314,21 +5999,6 @@
       "nota": "Inclui vaga na área de Direito do Trabalho e Processual do Trabalho.",
       "link": "https://progepe.ufla.br/index.php/concursos/concurso-docente/257-26/16959-edital-progepe-n-xxx-2026",
       "fonte": "Portal PROGEPE UFLA. Achada com Gemini em 09/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-09"
-    },
-    {
-      "id": "jbs-analista-de-compliance-sr-2026-12-18",
-      "titulo": "Analista de Compliance Sr",
-      "organizacao": "JBS",
-      "campo": "comercio-exterior",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "CLT",
-      "nota": "Posição sênior na área corporativa de Compliance da JBS.",
-      "link": "https://grupojbs.gupy.io/jobs/12577626",
-      "fonte": "Gupy (JBS). Achada com Gemini em 09/12/2026; confira no anúncio",
       "vistaEm": "2026-12-09"
     },
     {
@@ -6509,21 +6179,6 @@
       "nota": "Aceita todas as nacionalidades; exige mestrado em RI, Direitos Humanos ou Ciências Sociais.",
       "link": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177235&DepartmentId=18956&MediaId=59",
       "fonte": "Talentech / ATS oficial (Danish Refugee Council). Achada com Gemini em 10/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-10"
-    },
-    {
-      "id": "embaixada-do-japao-no-brasil-programa-jet-2027-cir-coordenador-de-relacoes-internacionais-3-vagas-2026-12-18",
-      "titulo": "Programa JET 2027 - CIR (Coordenador de Relações Internacionais) (3 vagas)",
-      "organizacao": "Embaixada do Japão no Brasil",
-      "campo": "diplomacia",
-      "tipo": "concurso",
-      "local": "Japão - seleção via Embaixada do Japão no Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Funcionário público especial em repartições regionais do Japão",
-      "nota": "Aberto a brasileiros com formação universitária e japonês (JLPT N2 a N1).",
-      "link": "https://www.br.emb-japan.go.jp/itpr_pt/jetprogramme.html",
-      "fonte": "Embaixada do Japão no Brasil. Achada com Gemini em 10/12/2026; confira no anúncio",
       "vistaEm": "2026-12-10"
     },
     {
@@ -6854,21 +6509,6 @@
       "nota": "Requer mestrado + 2 anos de experiência (ou bacharelado + 4 anos) e experiência em MEAL.",
       "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38483",
       "fonte": "UNDP Careers. Achada com Gemini em 11/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-11"
-    },
-    {
-      "id": "caf-prodes-programa-de-jovenes-talentos-2026-12-18",
-      "titulo": "PRODES+ Programa de Jóvenes Talentos",
-      "organizacao": "CAF",
-      "campo": "organismos",
-      "tipo": "trainee",
-      "local": "América Latina e Caribe (inclui Brasil)",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Programa de 18 meses",
-      "nota": "Para cidadãos ou residentes no Brasil (25 a 32 anos, pós-graduação).",
-      "link": "https://www.caf.com/es/especiales/prodesplus/",
-      "fonte": "CAF. Achada com Gemini em 11/12/2026; confira no anúncio",
       "vistaEm": "2026-12-11"
     },
     {
@@ -7757,21 +7397,6 @@
       "vistaEm": "2026-12-12"
     },
     {
-      "id": "tozzinifreire-secretaria-bilingue-2026-12-18",
-      "titulo": "Secretária Bilíngue",
-      "organizacao": "TozziniFreire",
-      "campo": "analise",
-      "tipo": "efetivo",
-      "local": "São Paulo, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo",
-      "nota": "Assessoria a executivos e clientes internacionais, logística de viagens e vistos.",
-      "link": "https://tozzinifreire.gupy.io/jobs/12868901",
-      "fonte": "Gupy (TozziniFreire). Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
       "id": "machado-meyer-banco-de-talentos-estagio-juridico-aproximageracao-2027-04-28",
       "titulo": "Banco de Talentos | Estágio Jurídico #APróximaGeração",
       "organizacao": "Machado Meyer",
@@ -7814,21 +7439,6 @@
       "nota": "Contracting and Procurement (Integrated Gas).",
       "link": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/SC-Commercial-Specialist_R211187-1",
       "fonte": "Workday (Shell). Achada com Gemini em 12/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-12"
-    },
-    {
-      "id": "gates-foundation-director-integrated-development-2026-12-18",
-      "titulo": "Director, Integrated Development",
-      "organizacao": "Gates Foundation",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Seattle, EUA",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Efetivo",
-      "nota": "Liderança na divisão de Global Health.",
-      "link": "https://gatesfoundation.wd1.myworkdayjobs.com/en-US/Gates/job/Seattle-WA/Director--Integrated-Development_B021820-1/apply",
-      "fonte": "Workday (Gates Foundation). Achada com Gemini em 12/12/2026; confira no anúncio",
       "vistaEm": "2026-12-12"
     },
     {
@@ -7934,36 +7544,6 @@
       "nota": "Auditorias e verificações dos protocolos Rainforest Alliance, RTRS, FSA SAI e C.A.F.E. Practices.",
       "link": "https://admin.imaflora.org/public/media/biblioteca/tdr_auditores_em_certificacao_agricola_dez26.pdf",
       "fonte": "Imaflora. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "fundacao-itau-itau-social-advogado-a-pleno-propriedade-intelectual-2026-12-18",
-      "titulo": "Advogado(a) Pleno | Propriedade Intelectual",
-      "organizacao": "Fundação Itaú / Itaú Social",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "São Paulo, SP, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "CLT",
-      "nota": "Atuação consultiva e preventiva em direitos autorais, propriedade intelectual e contratos do terceiro setor.",
-      "link": "https://fundacaoitau.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy / Fundação Itaú. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "ifrc-risk-informed-early-action-partnership-reap-consultant-roster-2026-12-18",
-      "titulo": "Risk-informed Early Action Partnership (REAP) - Consultant Roster",
-      "organizacao": "IFRC",
-      "campo": "organismos",
-      "tipo": "consultoria",
-      "local": "Global",
-      "remoto": true,
-      "prazo": "2026-12-18",
-      "contrato": "Consultoria (Roster)",
-      "nota": "Banco de consultores para ações antecipatórias climáticas e redução de risco de desastres.",
-      "link": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162162&jobTitle=Risk-informed+Early+Action+Partnership+%28REAP%29+-+Consultant+Roster",
-      "fonte": "IFRC Careers. Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
@@ -8459,21 +8039,6 @@
       "nota": "Área de Global Trade; revisão de NCM, Ex-Tarifário, GMC, Letec e auditoria aduaneira.",
       "link": "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Pessoa-Consultora-em-Classifica%C3%A7%C3%A3o-Fiscal-SP-04543-011/1444060433/",
       "fonte": "EY Careers. Achada com Gemini em 13/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-13"
-    },
-    {
-      "id": "amcham-brasil-estagio-em-eventos-e-relacionamento-hub-de-inteligencia-artificial-2026-12-18",
-      "titulo": "Estágio em Eventos e Relacionamento (Hub de Inteligência Artificial)",
-      "organizacao": "Amcham Brasil",
-      "campo": "comercio-exterior",
-      "tipo": "estagio",
-      "local": "São Paulo, SP, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Estágio",
-      "nota": "Modelo híbrido; apoio a fóruns, rodadas de negócios e relacionamento institucional.",
-      "link": "https://amchamcarreiras.gupy.io/jobs/12465814",
-      "fonte": "Gupy (Amcham Brasil). Achada com Gemini em 13/12/2026; confira no anúncio",
       "vistaEm": "2026-12-13"
     },
     {
@@ -9452,21 +9017,6 @@
       "vistaEm": "2026-12-16"
     },
     {
-      "id": "pnud-brasil-undp-assistente-de-projeto-npsa-5-office-based-2026-12-18",
-      "titulo": "Assistente de Projeto (NPSA-5, Office based)",
-      "organizacao": "PNUD Brasil (UNDP)",
-      "campo": "organismos",
-      "tipo": "efetivo",
-      "local": "Brasília - DF, Brasil",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "NPSA-5",
-      "nota": "Suporte administrativo e operacional a projetos em Brasília.",
-      "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38551",
-      "fonte": "Oracle Cloud (ATS oficial PNUD). Achada com Gemini em 16/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-16"
-    },
-    {
       "id": "onu-mulheres-un-women-elearning-campus-consultant-2026-12-21",
       "titulo": "eLearning Campus Consultant",
       "organizacao": "ONU Mulheres (UN Women)",
@@ -9719,21 +9269,6 @@
       "nota": "Publicada em 2026-12-17 no portal oficial Gupy da Craft.",
       "link": "https://craft.gupy.io/job/eyJqb2JJZCI6MTMwMDk0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Gupy (Craft). Achada com Gemini em 18/12/2026; confira no anúncio",
-      "vistaEm": "2026-12-18"
-    },
-    {
-      "id": "funbio-fundo-brasileiro-para-a-biodiversidade-consultoria-pf-elaboracao-de-plano-de-protecao-do-parque-estadual-marinho-",
-      "titulo": "Consultoria PF — Elaboração de Plano de Proteção do Parque Estadual Marinho do Parcel de Manuel Luís e APA das Reentrâncias Maranhenses",
-      "organizacao": "FUNBIO (Fundo Brasileiro para a Biodiversidade)",
-      "campo": "analise",
-      "tipo": "consultoria",
-      "local": "Maranhão / Território nacional",
-      "remoto": false,
-      "prazo": "2026-12-18",
-      "contrato": "Serviço Especializado Pessoa Física (GEF Mar, Cotação nº 0141-11/26)",
-      "nota": "Prazo encerra em 18/12/2026; contratação na Plataforma de Compras do Funbio.",
-      "link": "https://www.funbio.org.br/compras_contratacoes/funbio-publica-carta-convite-para-contratacao-de-servico-especializado-pessoa-fisica-consultoria-pf-para-elaboracao-de-plano-de-protecao-do-parque-estadual-marinho-do-parcel-de-manuel-luis-e-da-area-2/",
-      "fonte": "FUNBIO. Achada com Gemini em 18/12/2026; confira no anúncio",
       "vistaEm": "2026-12-18"
     },
     {
